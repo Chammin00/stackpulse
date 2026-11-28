@@ -100,10 +100,12 @@ function getApplyInstructions(repo) {
 }
 
 const POPULAR_BASELINE_EXCLUSIONS = new Set([
+  'public-apis/public-apis',
   'freecodecamp/freecodecamp',
   'ebookfoundation/free-programming-books',
   'nilbuild/developer-roadmap',
   'awesome-selfhosted/awesome-selfhosted',
+  'vinta/awesome-python',
   'torvalds/linux',
   'react/react',
   'tensorflow/tensorflow',
@@ -111,8 +113,11 @@ const POPULAR_BASELINE_EXCLUSIONS = new Set([
   'microsoft/vscode',
   '521xueweihan/hellogithub',
   'ohmyzsh/ohmyzsh',
+  'cyc2018/cs-notes',
   'flutter/flutter',
   'f/prompts.chat',
+  'huggingface/transformers',
+  'snailclimb/javaguide',
   'twbs/bootstrap',
   'iptv-org/iptv',
 ]);
