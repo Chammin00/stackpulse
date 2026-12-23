@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T15:06:24.394Z",
-  "latestDate": "2026-12-21",
-  "reportCount": 32,
+  "generatedAt": "2026-12-22T15:30:55.665Z",
+  "latestDate": "2026-12-22",
+  "reportCount": 33,
   "baseline": [
     {
       "tool": "Git",
@@ -95,6 +95,4028 @@
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-22",
+      "filename": "2026-12-22.md",
+      "title": "GitHub Daily Trending & Rising Projects Report — 2026-12-22",
+      "baseline": [
+        {
+          "tool": "Git",
+          "status": "Installed",
+          "installed": true,
+          "notes": "git version 2.53.0.windows.3"
+        },
+        {
+          "tool": "GitHub CLI (gh)",
+          "status": "Installed",
+          "installed": true,
+          "notes": "gh version 2.97.0 (authenticated; gh search repos, gh api, and gh release download verified)"
+        },
+        {
+          "tool": "Node.js / npm",
+          "status": "Installed",
+          "installed": true,
+          "notes": "v24.20.0 (npm 11.19.0 and npx available)"
+        },
+        {
+          "tool": "pnpm",
+          "status": "Installed",
+          "installed": true,
+          "notes": "12.26.0"
+        },
+        {
+          "tool": "bun",
+          "status": "Installed",
+          "installed": true,
+          "notes": "1.4.5"
+        },
+        {
+          "tool": "Python",
+          "status": "Installed",
+          "installed": true,
+          "notes": "Python 3.12.10"
+        },
+        {
+          "tool": "uv",
+          "status": "Installed",
+          "installed": true,
+          "notes": "uv 0.12.5"
+        },
+        {
+          "tool": "winget",
+          "status": "Installed",
+          "installed": true,
+          "notes": "v1.30.320"
+        },
+        {
+          "tool": "FFmpeg",
+          "status": "Installed",
+          "installed": true,
+          "notes": "ffmpeg 9.0.2 (Gyan.FFmpeg)"
+        },
+        {
+          "tool": ".NET SDK",
+          "status": "Installed",
+          "installed": true,
+          "notes": ".NET SDK 10.0.300"
+        },
+        {
+          "tool": "Vulkan Runtime",
+          "status": "Installed",
+          "installed": true,
+          "notes": "vulkaninfo.exe present (C:\\Windows\\System32\\vulkaninfo.exe)"
+        },
+        {
+          "tool": "Docker",
+          "status": "Not installed",
+          "installed": false,
+          "notes": "Required for container-first stacks (winget install Docker.DockerDesktop)"
+        },
+        {
+          "tool": "Rust (cargo/rustc)",
+          "status": "Not installed",
+          "installed": false,
+          "notes": "Required only when building Rust projects from source (winget install Rustlang.Rustup)"
+        },
+        {
+          "tool": "Go (go)",
+          "status": "Not installed",
+          "installed": false,
+          "notes": "Required only when building Go projects from source (winget install GoLang.Go)"
+        },
+        {
+          "tool": "CMake / C++ Build Tools",
+          "status": "Not installed",
+          "installed": false,
+          "notes": "Required only when compiling native C/C++/CUDA projects from source (winget install Kitware.CMake + VS Build Tools)"
+        }
+      ],
+      "popular": [
+        {
+          "id": "morluto/rea",
+          "owner": "morluto",
+          "name": "rea",
+          "rank": 1,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/morluto/rea",
+          "stars": 507558,
+          "forks": 121016,
+          "openIssues": 1152,
+          "language": "TypeScript",
+          "license": "MIT",
+          "created": "2026-04-14",
+          "pushed": "2026-12-22T15:08:25Z",
+          "release": "rea-agents-7.2.0",
+          "summary": "Reverse Engineer Anything (REA) — an MCP server and CLI (`rea-agents`) bridging AI coding agents to reverse-engineering workflows across native binaries, JavaScript/Electron apps, .NET assemblies, and runtime behavior.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Register REA's MCP server and skills using **Node.js `v24.20.0`** (`npx`), or clone locally with **`gh 2.97.0`**. Static JS/Electron analysis works out of the box and **.NET SDK `10.0.300`** is installed for .NET assemblies; deep native binary decompilation requires an external Ghidra, Hopper, or IDA installation.\n  ```powershell\n  npx rea-agents setup\n  # Or clone locally:\n  gh repo clone morluto/rea\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Register REA's MCP server and skills using **Node.js `v24.20.0`** (`npx`), or clone locally with **`gh 2.97.0`**. Static JS/Electron analysis works out of the box and **.NET SDK `10.0.300`** is installed for .NET assemblies; deep native binary decompilation requires an external Ghidra, Hopper, or IDA installation."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "npx rea-agents setup\n  # Or clone locally:\n  gh repo clone morluto/rea"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "openclaw/openclaw",
+          "owner": "openclaw",
+          "name": "openclaw",
+          "rank": 2,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/openclaw/openclaw",
+          "stars": 396614,
+          "forks": 83251,
+          "openIssues": 9925,
+          "language": "TypeScript",
+          "license": "MIT",
+          "created": "2025-11-24",
+          "pushed": "2026-12-22T15:25:02Z",
+          "release": "v2026.12.17",
+          "summary": "Open-source self-hosted personal AI assistant and local gateway keeping state, memory, and credentials on your own hardware while bridging messaging channels and swappable model plugins.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Install natively on Windows via PowerShell or **npm `11.19.0`** on **Node.js `v24.20.0`**; containerized deployment requires **Docker** (**not installed**; `winget install Docker.DockerDesktop`).\n  ```powershell\n  npm install -g openclaw@latest --allow-scripts=openclaw\n  openclaw onboard --install-daemon\n  openclaw gateway status\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Install natively on Windows via PowerShell or **npm `11.19.0`** on **Node.js `v24.20.0`**; containerized deployment requires **Docker** (**not installed**; `winget install Docker.DockerDesktop`)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "npm install -g openclaw@latest --allow-scripts=openclaw\n  openclaw onboard --install-daemon\n  openclaw gateway status"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "winget"
+            ],
+            "missingDeps": [
+              "Docker (optional/workaround)"
+            ]
+          }
+        },
+        {
+          "id": "mattpocock/skills",
+          "owner": "mattpocock",
+          "name": "skills",
+          "rank": 3,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/mattpocock/skills",
+          "stars": 355218,
+          "forks": 30070,
+          "openIssues": 233,
+          "language": "Shell",
+          "license": "MIT",
+          "created": "2026-02-03",
+          "pushed": "2026-12-21T11:32:25Z",
+          "release": "v1.3.2",
+          "summary": "Curated collection of production engineering agent skills (`SKILL.md` workflows for TDD, planning, architecture, and reviews) ready to install into Claude Code, Codex, Copilot, and compatible coding agents.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Install directly into your coding agent via **Node.js `v24.20.0`** (`npx`) or clone with **`gh 2.97.0`** (pure Markdown/shell definitions with zero extra runtime dependencies).\n  ```powershell\n  npx skills@latest add mattpocock/skills\n  # Or clone to inspect skills locally:\n  gh repo clone mattpocock/skills\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Install directly into your coding agent via **Node.js `v24.20.0`** (`npx`) or clone with **`gh 2.97.0`** (pure Markdown/shell definitions with zero extra runtime dependencies)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "npx skills@latest add mattpocock/skills\n  # Or clone to inspect skills locally:\n  gh repo clone mattpocock/skills"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "affaan-m/ECC",
+          "owner": "affaan-m",
+          "name": "ECC",
+          "rank": 4,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/affaan-m/ECC",
+          "stars": 326645,
+          "forks": 47683,
+          "openIssues": 211,
+          "language": "JavaScript",
+          "license": "MIT",
+          "created": "2026-01-18",
+          "pushed": "2026-12-22T11:17:20Z",
+          "release": "v2.2.3",
+          "summary": "Everything Claude Code (ECC) — agent harness performance optimization system bundling production skills, continuous instincts, memory persistence, security guards, and research-first workflows across Claude Code, Codex, Cursor, and Antigravity.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Run the universal setup via **Node.js `v24.20.0`** (`npx`) or clone with **`gh 2.97.0`**.\n  ```powershell\n  npx ecc-universal@2.2.3 setup\n  # Or clone locally:\n  gh repo clone affaan-m/ECC\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Run the universal setup via **Node.js `v24.20.0`** (`npx`) or clone with **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "npx ecc-universal@2.2.3 setup\n  # Or clone locally:\n  gh repo clone affaan-m/ECC"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "NousResearch/hermes-agent",
+          "owner": "NousResearch",
+          "name": "hermes-agent",
+          "rank": 5,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "stars": 275403,
+          "forks": 63013,
+          "openIssues": 58341,
+          "language": "Python",
+          "license": "Other",
+          "created": "2025-07-22",
+          "pushed": "2026-12-22T15:25:11Z",
+          "release": "v1.0.8",
+          "summary": "Self-improving autonomous AI agent by Nous Research featuring a built-in learning loop, persistent episodic memory, multi-step tool execution, and extensible skill/plugin harnesses.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and install into an isolated **Python `3.12.10`** environment using **`uv 0.12.5`**.\n  ```powershell\n  gh repo clone NousResearch/hermes-agent\n  Set-Location \"hermes-agent\"\n  uv venv --python 3.12\n  uv pip install -e .\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and install into an isolated **Python `3.12.10`** environment using **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone NousResearch/hermes-agent\n  Set-Location \"hermes-agent\"\n  uv venv --python 3.12\n  uv pip install -e ."
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "anomalyco/opencode",
+          "owner": "anomalyco",
+          "name": "opencode",
+          "rank": 6,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/anomalyco/opencode",
+          "stars": 235285,
+          "forks": 32414,
+          "openIssues": 4645,
+          "language": "Rust",
+          "license": "MIT",
+          "created": "2025-04-30",
+          "pushed": "2026-12-22T15:23:31Z",
+          "release": "v2.6.7",
+          "summary": "Open-source terminal and desktop AI coding agent built in Rust with multi-provider LLM support, LSP integration, and native Windows CLI/desktop binaries.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary / Installer Available:** **Rust (`cargo`)** is **not installed**; download `opencode-windows-x64.zip` or `opencode-desktop-win-x64.exe` from release `v2.6.7` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v2.6.7 -R anomalyco/opencode --pattern \"opencode-windows-x64.zip\"\n  # Or download the Windows desktop installer:\n  gh release download v2.6.7 -R anomalyco/opencode --pattern \"opencode-desktop-win-x64.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary / Installer Available:** **Rust (`cargo`)** is **not installed**; download `opencode-windows-x64.zip` or `opencode-desktop-win-x64.exe` from release `v2.6.7` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v2.6.7 -R anomalyco/opencode --pattern \"opencode-windows-x64.zip\"\n  # Or download the Windows desktop installer:\n  gh release download v2.6.7 -R anomalyco/opencode --pattern \"opencode-desktop-win-x64.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "firecrawl/firecrawl",
+          "owner": "firecrawl",
+          "name": "firecrawl",
+          "rank": 7,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "stars": 222963,
+          "forks": 11624,
+          "openIssues": 1045,
+          "language": "TypeScript",
+          "license": "AGPL-3.0",
+          "created": "2024-04-15",
+          "pushed": "2026-12-22T13:03:36Z",
+          "release": "v2.11.0",
+          "summary": "Web crawling and structured data extraction API turning websites into clean LLM-ready Markdown, JSON, and agent-accessible knowledge graphs.",
+          "apply": {
+            "raw": "- **Ready for CLI/Cloud Use / Docker Needed for Full Self-Host:** Use the CLI/SDK via **Node.js `v24.20.0`** (`npx`) or **Python `3.12.10`** (`uv`), or clone with **`gh 2.97.0`**. Full self-hosted stack (`docker-compose.yaml`) requires **Docker** (**not installed**; `winget install Docker.DockerDesktop`).\n  ```powershell\n  npx firecrawl-cli --help\n  # Or clone to inspect apps and skills:\n  gh repo clone firecrawl/firecrawl\n  ```",
+            "notes": [
+              "**Ready for CLI/Cloud Use / Docker Needed for Full Self-Host:** Use the CLI/SDK via **Node.js `v24.20.0`** (`npx`) or **Python `3.12.10`** (`uv`), or clone with **`gh 2.97.0`**. Full self-hosted stack (`docker-compose.yaml`) requires **Docker** (**not installed**; `winget install Docker.DockerDesktop`)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "npx firecrawl-cli --help\n  # Or clone to inspect apps and skills:\n  gh repo clone firecrawl/firecrawl"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "Python 3.12",
+              "uv",
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": [
+              "Docker (optional/workaround)"
+            ]
+          }
+        },
+        {
+          "id": "yt-dlp/yt-dlp",
+          "owner": "yt-dlp",
+          "name": "yt-dlp",
+          "rank": 8,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/yt-dlp/yt-dlp",
+          "stars": 217503,
+          "forks": 19311,
+          "openIssues": 2750,
+          "language": "Python",
+          "license": "UNLICENSE",
+          "created": "2020-10-26",
+          "pushed": "2026-12-22T06:43:07Z",
+          "release": "2026.12.12",
+          "summary": "Feature-rich command-line audio/video downloader supporting thousands of sites, format selection, sponsorblock integration, and post-processing.",
+          "apply": {
+            "raw": "- **Ready on Baseline / Prebuilt Windows Binary:** Download `yt-dlp.exe` from release `2026.12.12` via **`gh 2.97.0`**, install via **winget `v1.30.320`**, or install with **`uv 0.12.5`** on **Python `3.12.10`** (**FFmpeg `9.0.2`** is already installed for muxing).\n  ```powershell\n  winget install yt-dlp.yt-dlp\n  # Or download the standalone Windows binary:\n  gh release download 2026.12.12 -R yt-dlp/yt-dlp --pattern \"yt-dlp.exe\"\n  ```",
+            "notes": [
+              "**Ready on Baseline / Prebuilt Windows Binary:** Download `yt-dlp.exe` from release `2026.12.12` via **`gh 2.97.0`**, install via **winget `v1.30.320`**, or install with **`uv 0.12.5`** on **Python `3.12.10`** (**FFmpeg `9.0.2`** is already installed for muxing)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "winget install yt-dlp.yt-dlp\n  # Or download the standalone Windows binary:\n  gh release download 2026.12.12 -R yt-dlp/yt-dlp --pattern \"yt-dlp.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI",
+              "winget",
+              "FFmpeg"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "n8n-io/n8n",
+          "owner": "n8n-io",
+          "name": "n8n",
+          "rank": 9,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/n8n-io/n8n",
+          "stars": 214979,
+          "forks": 61931,
+          "openIssues": 1149,
+          "language": "TypeScript",
+          "license": "Other",
+          "created": "2019-06-22",
+          "pushed": "2026-12-22T15:24:22Z",
+          "release": "n8n@3.7.4",
+          "summary": "Fair-code visual workflow automation platform with native AI agent nodes, LangChain orchestration, webhooks, and 400+ app integrations.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Run natively on **Node.js `v24.20.0`** via `npx` or install globally with **npm `11.19.0`** (production Compose stacks require **Docker**, **not installed**).\n  ```powershell\n  npx n8n@latest\n  # Or install globally:\n  npm install -g n8n\n  n8n start\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Run natively on **Node.js `v24.20.0`** via `npx` or install globally with **npm `11.19.0`** (production Compose stacks require **Docker**, **not installed**)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "npx n8n@latest\n  # Or install globally:\n  npm install -g n8n\n  n8n start"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "stablyai/orca",
+          "owner": "stablyai",
+          "name": "orca",
+          "rank": 10,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/stablyai/orca",
+          "stars": 204296,
+          "forks": 13256,
+          "openIssues": 15630,
+          "language": "TypeScript",
+          "license": "MIT",
+          "created": "2026-03-17",
+          "pushed": "2026-12-22T15:24:56Z",
+          "release": "v1.4.319",
+          "summary": "Desktop and remote runner for orchestrating fleets of coding agents (Claude Code, Codex, Grok, Antigravity) using your existing subscriptions across desktop and mobile.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** Download `orca-windows-setup.exe` from release `v1.4.319` via **`gh 2.97.0`**, or clone and develop with **Node.js `v24.20.0`**.\n  ```powershell\n  gh release download v1.4.319 -R stablyai/orca --pattern \"orca-windows-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** Download `orca-windows-setup.exe` from release `v1.4.319` via **`gh 2.97.0`**, or clone and develop with **Node.js `v24.20.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v1.4.319 -R stablyai/orca --pattern \"orca-windows-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "ultraworkers/claw-code",
+          "owner": "ultraworkers",
+          "name": "claw-code",
+          "rank": 11,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/ultraworkers/claw-code",
+          "stars": 194184,
+          "forks": 106502,
+          "openIssues": 1,
+          "language": "Rust",
+          "license": "MIT",
+          "created": "2026-03-31",
+          "pushed": "2026-12-22T15:24:30Z",
+          "release": "v0.1.233",
+          "summary": "Agent-managed Rust coding harness built and continuously evolved autonomously via Gajae-Code / LazyCodex workflows.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `claw-windows-x64.exe` directly from release `v0.1.233` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.1.233 -R ultraworkers/claw-code --pattern \"claw-windows-x64.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `claw-windows-x64.exe` directly from release `v0.1.233` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.1.233 -R ultraworkers/claw-code --pattern \"claw-windows-x64.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "ollama/ollama",
+          "owner": "ollama",
+          "name": "ollama",
+          "rank": 12,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/ollama/ollama",
+          "stars": 191054,
+          "forks": 19814,
+          "openIssues": 5302,
+          "language": "Go",
+          "license": "MIT",
+          "created": "2023-06-26",
+          "pushed": "2026-12-22T08:28:19Z",
+          "release": "v0.40.25",
+          "summary": "Local LLM runtime for pulling and serving open-weight models (DeepSeek, Qwen, Gemma, Kimi, GLM, Llama) behind an OpenAI-compatible local API.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Go** and **C/C++ build tools** are **not installed**; download `OllamaSetup.exe` from release `v0.40.25` via **`gh 2.97.0`** or install with **winget `v1.30.320`**.\n  ```powershell\n  winget install Ollama.Ollama\n  # Or download the Windows installer from release v0.40.25:\n  gh release download v0.40.25 -R ollama/ollama --pattern \"OllamaSetup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Go** and **C/C++ build tools** are **not installed**; download `OllamaSetup.exe` from release `v0.40.25` via **`gh 2.97.0`** or install with **winget `v1.30.320`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "winget install Ollama.Ollama\n  # Or download the Windows installer from release v0.40.25:\n  gh release download v0.40.25 -R ollama/ollama --pattern \"OllamaSetup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Significant-Gravitas/AutoGPT",
+          "owner": "Significant-Gravitas",
+          "name": "AutoGPT",
+          "rank": 13,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT",
+          "stars": 188674,
+          "forks": 45768,
+          "openIssues": 873,
+          "language": "Python",
+          "license": "Other",
+          "created": "2023-03-16",
+          "pushed": "2026-12-22T13:04:00Z",
+          "release": "autogpt-platform-beta-v0.12.6",
+          "summary": "Visual AI agent builder and platform providing autonomous multi-agent blocks for research, content, sales, and operations.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Desktop Client / Docker for Platform:** Download `AutoGPTLocalPC-win-x64-Setup.exe` from release `autogpt-platform-beta-v0.12.6` via **`gh 2.97.0`**; full self-hosted platform stack requires **Docker** (**not installed**).\n  ```powershell\n  gh release download autogpt-platform-beta-v0.12.6 -R Significant-Gravitas/AutoGPT --pattern \"AutoGPTLocalPC-win-x64-Setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Desktop Client / Docker for Platform:** Download `AutoGPTLocalPC-win-x64-Setup.exe` from release `autogpt-platform-beta-v0.12.6` via **`gh 2.97.0`**; full self-hosted platform stack requires **Docker** (**not installed**)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download autogpt-platform-beta-v0.12.6 -R Significant-Gravitas/AutoGPT --pattern \"AutoGPTLocalPC-win-x64-Setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": [
+              "Docker (optional/workaround)"
+            ]
+          }
+        },
+        {
+          "id": "msitarzewski/agency-agents",
+          "owner": "msitarzewski",
+          "name": "agency-agents",
+          "rank": 14,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/msitarzewski/agency-agents",
+          "stars": 177299,
+          "forks": 29005,
+          "openIssues": 297,
+          "language": "Shell",
+          "license": "MIT",
+          "created": "2025-10-13",
+          "pushed": "2026-12-22T05:35:02Z",
+          "release": "",
+          "summary": "Comprehensive library of role-specialized AI agent personas and workflow prompts spanning frontend, design, marketing, and engineering.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and copy agent Markdown definitions directly into your `.agents/` or `.claude/` directory.\n  ```powershell\n  gh repo clone msitarzewski/agency-agents\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and copy agent Markdown definitions directly into your `.agents/` or `.claude/` directory."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone msitarzewski/agency-agents"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "owner": "nextlevelbuilder",
+          "name": "ui-ux-pro-max-skill",
+          "rank": 15,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "stars": 166886,
+          "forks": 17480,
+          "openIssues": 97,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2025-11-30",
+          "pushed": "2026-12-22T13:04:50Z",
+          "release": "v2.15.0",
+          "summary": "Cross-platform AI design intelligence skill providing UI/UX pattern systems, typography/color heuristics, and component critiques for coding agents.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Install via **Node.js `v24.20.0`** (`npx`) or clone with **`gh 2.97.0`** (**Python `3.12.10`** is installed for helper search scripts).\n  ```powershell\n  npx uipro-cli init\n  # Or clone directly:\n  gh repo clone nextlevelbuilder/ui-ux-pro-max-skill\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Install via **Node.js `v24.20.0`** (`npx`) or clone with **`gh 2.97.0`** (**Python `3.12.10`** is installed for helper search scripts)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "npx uipro-cli init\n  # Or clone directly:\n  gh repo clone nextlevelbuilder/ui-ux-pro-max-skill"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "Python 3.12",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "clash-verge-rev/clash-verge-rev",
+          "owner": "clash-verge-rev",
+          "name": "clash-verge-rev",
+          "rank": 16,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+          "stars": 166736,
+          "forks": 11918,
+          "openIssues": 616,
+          "language": "Rust",
+          "license": "GPL-3.0",
+          "created": "2023-11-21",
+          "pushed": "2026-12-22T15:16:38Z",
+          "release": "v2.6.0",
+          "summary": "Modern Tauri-based cross-platform proxy GUI client for Clash Meta (Mihomo) with TUN mode, rule editing, and Windows installers.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `Clash.Verge_2.6.0_x64-setup.exe` from release `v2.6.0` via **`gh 2.97.0`** or install via **winget `v1.30.320`**.\n  ```powershell\n  gh release download v2.6.0 -R clash-verge-rev/clash-verge-rev --pattern \"Clash.Verge_2.6.0_x64-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `Clash.Verge_2.6.0_x64-setup.exe` from release `v2.6.0` via **`gh 2.97.0`** or install via **winget `v1.30.320`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v2.6.0 -R clash-verge-rev/clash-verge-rev --pattern \"Clash.Verge_2.6.0_x64-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Graphify-Labs/graphify",
+          "owner": "Graphify-Labs",
+          "name": "graphify",
+          "rank": 17,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "stars": 163846,
+          "forks": 15849,
+          "openIssues": 2070,
+          "language": "Python",
+          "license": "APACHE-2.0",
+          "created": "2026-04-03",
+          "pushed": "2026-12-20T21:13:47Z",
+          "release": "v0.9.132",
+          "summary": "Codebase, SQL schema, config, and PDF analyzer that converts repositories into a queryable knowledge graph for AI coding agents.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and install into an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**.\n  ```powershell\n  gh repo clone Graphify-Labs/graphify\n  Set-Location \"graphify\"\n  uv venv --python 3.12\n  uv pip install -e .\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and install into an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone Graphify-Labs/graphify\n  Set-Location \"graphify\"\n  uv venv --python 3.12\n  uv pip install -e ."
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "langgenius/dify",
+          "owner": "langgenius",
+          "name": "dify",
+          "rank": 18,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/langgenius/dify",
+          "stars": 163545,
+          "forks": 25939,
+          "openIssues": 1684,
+          "language": "Python",
+          "license": "Other",
+          "created": "2023-04-12",
+          "pushed": "2026-12-22T15:18:22Z",
+          "release": "1.21.0",
+          "summary": "Visual LLM app development platform for building RAG pipelines, agentic workflows, and tool-enabled APIs.",
+          "apply": {
+            "raw": "- **Prebuilt CLI Binary / Docker Needed for Full Self-Host:** Download `difyctl-v1.21.0-windows-x64.exe` from release `1.21.0` via **`gh 2.97.0`**; full self-hosted Dify server stack requires **Docker** (**not installed**; `winget install Docker.DockerDesktop`).\n  ```powershell\n  gh release download 1.21.0 -R langgenius/dify --pattern \"difyctl-v1.21.0-windows-x64.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt CLI Binary / Docker Needed for Full Self-Host:** Download `difyctl-v1.21.0-windows-x64.exe` from release `1.21.0` via **`gh 2.97.0`**; full self-hosted Dify server stack requires **Docker** (**not installed**; `winget install Docker.DockerDesktop`)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download 1.21.0 -R langgenius/dify --pattern \"difyctl-v1.21.0-windows-x64.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Python 3.12",
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": [
+              "Docker (optional/workaround)"
+            ]
+          }
+        },
+        {
+          "id": "farion1231/cc-switch",
+          "owner": "farion1231",
+          "name": "cc-switch",
+          "rank": 19,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/farion1231/cc-switch",
+          "stars": 163205,
+          "forks": 10583,
+          "openIssues": 819,
+          "language": "Rust",
+          "license": "MIT",
+          "created": "2025-08-04",
+          "pushed": "2026-12-22T14:12:17Z",
+          "release": "v4.0.60",
+          "summary": "Cross-platform Tauri desktop utility for switching API providers, profiles, and MCP configurations across Claude Code, Codex, Gemini CLI, OpenCode, and Antigravity.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `CC-Switch-v4.0.60-Windows.msi` or `CC-Switch-v4.0.60-Windows-Portable.zip` from release `v4.0.60` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v4.0.60 -R farion1231/cc-switch --pattern \"CC-Switch-v4.0.60-Windows.msi\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `CC-Switch-v4.0.60-Windows.msi` or `CC-Switch-v4.0.60-Windows-Portable.zip` from release `v4.0.60` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v4.0.60 -R farion1231/cc-switch --pattern \"CC-Switch-v4.0.60-Windows.msi\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "open-webui/open-webui",
+          "owner": "open-webui",
+          "name": "open-webui",
+          "rank": 20,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/open-webui/open-webui",
+          "stars": 161735,
+          "forks": 23457,
+          "openIssues": 242,
+          "language": "Svelte",
+          "license": "Other",
+          "created": "2023-10-06",
+          "pushed": "2026-12-21T19:00:52Z",
+          "release": "v0.14.3",
+          "summary": "Extensible offline-first web interface for Ollama and OpenAI-compatible APIs featuring RAG, tools, voice, and multi-model chat.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Install directly using **`uv 0.12.5`** with **Python `3.12.10`** (isolated tool environment) and pair with local Ollama; Docker Compose setup requires **Docker** (**not installed**).\n  ```powershell\n  uv tool install --python 3.12 open-webui\n  open-webui serve\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Install directly using **`uv 0.12.5`** with **Python `3.12.10`** (isolated tool environment) and pair with local Ollama; Docker Compose setup requires **Docker** (**not installed**)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "uv tool install --python 3.12 open-webui\n  open-webui serve"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv"
+            ],
+            "missingDeps": [
+              "Docker (optional/workaround)"
+            ]
+          }
+        },
+        {
+          "id": "anthropics/claude-code",
+          "owner": "anthropics",
+          "name": "claude-code",
+          "rank": 21,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/anthropics/claude-code",
+          "stars": 160105,
+          "forks": 24840,
+          "openIssues": 12816,
+          "language": "TypeScript",
+          "license": "Unspecified",
+          "created": "2025-02-22",
+          "pushed": "2026-12-22T06:55:26Z",
+          "release": "v2.1.355",
+          "summary": "Anthropic's terminal agentic coding assistant that reads repositories, edits files, runs shell commands, and integrates MCP servers.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary / Ready on Baseline:** Download `claude-win32-x64.zip` from release `v2.1.355` via **`gh 2.97.0`** or install globally via **npm `11.19.0`** on **Node.js `v24.20.0`**.\n  ```powershell\n  npm install -g @anthropic-ai/claude-code\n  # Or download the standalone Windows ZIP:\n  gh release download v2.1.355 -R anthropics/claude-code --pattern \"claude-win32-x64.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary / Ready on Baseline:** Download `claude-win32-x64.zip` from release `v2.1.355` via **`gh 2.97.0`** or install globally via **npm `11.19.0`** on **Node.js `v24.20.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "npm install -g @anthropic-ai/claude-code\n  # Or download the standalone Windows ZIP:\n  gh release download v2.1.355 -R anthropics/claude-code --pattern \"claude-win32-x64.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Genymobile/scrcpy",
+          "owner": "Genymobile",
+          "name": "scrcpy",
+          "rank": 22,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Genymobile/scrcpy",
+          "stars": 158851,
+          "forks": 14521,
+          "openIssues": 2981,
+          "language": "C",
+          "license": "APACHE-2.0",
+          "created": "2017-11-21",
+          "pushed": "2026-12-22T14:17:26Z",
+          "release": "v5.2",
+          "summary": "Low-latency, zero-root Android screen mirroring and USB/TCP-IP device control utility.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **C compilers/Meson** are **not installed**; download `scrcpy-win64-v5.2.zip` from release `v5.2` via **`gh 2.97.0`** or install via **winget `v1.30.320`**.\n  ```powershell\n  gh release download v5.2 -R Genymobile/scrcpy --pattern \"scrcpy-win64-v5.2.zip\"\n  # Or via winget:\n  winget install Genymobile.scrcpy\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **C compilers/Meson** are **not installed**; download `scrcpy-win64-v5.2.zip` from release `v5.2` via **`gh 2.97.0`** or install via **winget `v1.30.320`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v5.2 -R Genymobile/scrcpy --pattern \"scrcpy-win64-v5.2.zip\"\n  # Or via winget:\n  winget install Genymobile.scrcpy"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "langflow-ai/langflow",
+          "owner": "langflow-ai",
+          "name": "langflow",
+          "rank": 23,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/langflow-ai/langflow",
+          "stars": 157431,
+          "forks": 10533,
+          "openIssues": 1567,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2023-02-08",
+          "pushed": "2026-12-22T15:21:27Z",
+          "release": "v1.14.1",
+          "summary": "Visual low-code IDE and runtime for designing and deploying LangChain/Python AI agent workflows and APIs.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Install from release wheel or PyPI into an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**.\n  ```powershell\n  uv venv --python 3.12\n  uv pip install langflow\n  uv run langflow run\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Install from release wheel or PyPI into an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "uv venv --python 3.12\n  uv pip install langflow\n  uv run langflow run"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "github/spec-kit",
+          "owner": "github",
+          "name": "spec-kit",
+          "rank": 24,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/github/spec-kit",
+          "stars": 156552,
+          "forks": 14039,
+          "openIssues": 216,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2025-08-21",
+          "pushed": "2026-12-22T14:39:04Z",
+          "release": "v1.5.1",
+          "summary": "GitHub's Spec-Driven Development (SDD) toolkit providing structured specifications, plans, and agent task workflows.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Run `specify-cli` directly via **`uv 0.12.5`** on **Python `3.12.10`** or clone with **`gh 2.97.0`**.\n  ```powershell\n  uvx --from git+https://github.com/github/spec-kit.git specify --help\n  # Or clone locally:\n  gh repo clone github/spec-kit\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Run `specify-cli` directly via **`uv 0.12.5`** on **Python `3.12.10`** or clone with **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "uvx --from git+https://github.com/github/spec-kit.git specify --help\n  # Or clone locally:\n  gh repo clone github/spec-kit"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI",
+              "git"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Comfy-Org/ComfyUI",
+          "owner": "Comfy-Org",
+          "name": "ComfyUI",
+          "rank": 25,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Comfy-Org/ComfyUI",
+          "stars": 152503,
+          "forks": 18416,
+          "openIssues": 5932,
+          "language": "Python",
+          "license": "GPL-3.0",
+          "created": "2023-01-17",
+          "pushed": "2026-12-22T14:39:20Z",
+          "release": "v0.49.0",
+          "summary": "Node-graph diffusion and multimodal generation engine with modular workflows for image, video, and audio models.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Portable / Ready on Baseline:** Download `ComfyUI_windows_portable_nvidia.7z` (or `amd`/`intel`) from release `v0.49.0` via **`gh 2.97.0`**, or clone and install via **`uv 0.12.5`** on **Python `3.12.10`**.\n  ```powershell\n  gh release download v0.49.0 -R Comfy-Org/ComfyUI --pattern \"ComfyUI_windows_portable_nvidia.7z\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Portable / Ready on Baseline:** Download `ComfyUI_windows_portable_nvidia.7z` (or `amd`/`intel`) from release `v0.49.0` via **`gh 2.97.0`**, or clone and install via **`uv 0.12.5`** on **Python `3.12.10`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.49.0 -R Comfy-Org/ComfyUI --pattern \"ComfyUI_windows_portable_nvidia.7z\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Node.js / npm",
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "storytold/photocraft",
+          "owner": "storytold",
+          "name": "photocraft",
+          "rank": 1,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/storytold/photocraft",
+          "stars": 85532,
+          "forks": 14824,
+          "openIssues": 6751,
+          "language": "Rust",
+          "license": "APACHE-2.0",
+          "created": "2026-09-30",
+          "pushed": "2026-12-22T15:23:53Z",
+          "release": "v0.24.6",
+          "summary": "Pure-Rust open-source photo and raster editor built from scratch with non-destructive layers, RAW workflows, and GPU-accelerated canvas rendering.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `photocraft-0.24.6-windows-x64.msi` or portable ZIP from release `v0.24.6` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.24.6 -R storytold/photocraft --pattern \"photocraft-0.24.6-windows-x64.msi\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `photocraft-0.24.6-windows-x64.msi` or portable ZIP from release `v0.24.6` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.24.6 -R storytold/photocraft --pattern \"photocraft-0.24.6-windows-x64.msi\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "ccch1mneyyy/dsh-Go",
+          "owner": "ccch1mneyyy",
+          "name": "dsh-Go",
+          "rank": 2,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "stars": 69985,
+          "forks": 2640,
+          "openIssues": 1971,
+          "language": "Dart",
+          "license": "AGPL-3.0",
+          "created": "2026-10-25",
+          "pushed": "2026-12-22T15:17:55Z",
+          "release": "v2.2.0",
+          "summary": "Cross-platform mobile and desktop client for DeepSeek Harness, Claude Code, Codex, and Antigravity supporting both local execution and remote PC control.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Flutter/Dart SDK** is **not installed**; download `dsh-go-windows-x64-2.2.0-setup.exe` or portable ZIP from release `v2.2.0` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v2.2.0 -R ccch1mneyyy/dsh-Go --pattern \"dsh-go-windows-x64-2.2.0-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Flutter/Dart SDK** is **not installed**; download `dsh-go-windows-x64-2.2.0-setup.exe` or portable ZIP from release `v2.2.0` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v2.2.0 -R ccch1mneyyy/dsh-Go --pattern \"dsh-go-windows-x64-2.2.0-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "bilawalsidhu/gods-eye-view",
+          "owner": "bilawalsidhu",
+          "name": "gods-eye-view",
+          "rank": 3,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/bilawalsidhu/gods-eye-view",
+          "stars": 69968,
+          "forks": 13949,
+          "openIssues": 420,
+          "language": "JavaScript",
+          "license": "Other",
+          "created": "2026-06-22",
+          "pushed": "2026-12-22T15:13:38Z",
+          "release": "v0.4.0",
+          "summary": "Browser-based 3D geospatial intelligence and live satellite/flight/ship tracking simulator powered by real open-source telemetry feeds.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and run the frontend/server locally on **Node.js `v24.20.0`** (`npm`).\n  ```powershell\n  gh repo clone bilawalsidhu/gods-eye-view\n  Set-Location \"gods-eye-view\"\n  npm install\n  npm run dev\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and run the frontend/server locally on **Node.js `v24.20.0`** (`npm`)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone bilawalsidhu/gods-eye-view\n  Set-Location \"gods-eye-view\"\n  npm install\n  npm run dev"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Niko1221/Strata",
+          "owner": "Niko1221",
+          "name": "Strata",
+          "rank": 4,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Niko1221/Strata",
+          "stars": 67722,
+          "forks": 7581,
+          "openIssues": 1788,
+          "language": "C++",
+          "license": "MIT",
+          "created": "2026-09-24",
+          "pushed": "2026-12-22T08:53:47Z",
+          "release": "v0.2.38",
+          "summary": "One-click consumer-hardware inference app enabling large AI models to run locally across Windows, Linux, and macOS.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **C++ Build Tools** are **not installed**; download `Strata-0.2.38-windows-x64-setup.exe` or `install.ps1` from release `v0.2.38` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.2.38 -R Niko1221/Strata --pattern \"Strata-0.2.38-windows-x64-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **C++ Build Tools** are **not installed**; download `Strata-0.2.38-windows-x64-setup.exe` or `install.ps1` from release `v0.2.38` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.2.38 -R Niko1221/Strata --pattern \"Strata-0.2.38-windows-x64-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Gathin23/cleanyourtv",
+          "owner": "Gathin23",
+          "name": "cleanyourtv",
+          "rank": 5,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Gathin23/cleanyourtv",
+          "stars": 66007,
+          "forks": 8797,
+          "openIssues": 197,
+          "language": "Python",
+          "license": "Other",
+          "created": "2026-10-17",
+          "pushed": "2026-12-21T14:39:33Z",
+          "release": "v3.8.0",
+          "summary": "Wi-Fi ADB utility and launcher replacement that strips bloatware and ads from Android TV / Google TV devices for a clean home screen.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and run with **Python `3.12.10`** via **`uv 0.12.5`** (install Android Platform Tools via `winget install Google.PlatformTools` if `adb` is not on PATH).\n  ```powershell\n  gh repo clone Gathin23/cleanyourtv\n  Set-Location \"cleanyourtv\"\n  uv venv --python 3.12\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and run with **Python `3.12.10`** via **`uv 0.12.5`** (install Android Platform Tools via `winget install Google.PlatformTools` if `adb` is not on PATH)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone Gathin23/cleanyourtv\n  Set-Location \"cleanyourtv\"\n  uv venv --python 3.12"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "boykopovar/AnyPS5",
+          "owner": "boykopovar",
+          "name": "AnyPS5",
+          "rank": 6,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/boykopovar/AnyPS5",
+          "stars": 63996,
+          "forks": 6215,
+          "openIssues": 1129,
+          "language": "C++",
+          "license": "GPL-2.0",
+          "created": "2026-08-03",
+          "pushed": "2026-12-22T15:25:11Z",
+          "release": "v0.1.6",
+          "summary": "Experimental static recompilation and PRX relinking toolkit for porting PS5 executables to Windows and Linux.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Release Available:** **CMake / C++ Build Tools** are **not installed**; download `prx-windows-v0.1.6.zip` from release `v0.1.6` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.1.6 -R boykopovar/AnyPS5 --pattern \"prx-windows-v0.1.6.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Release Available:** **CMake / C++ Build Tools** are **not installed**; download `prx-windows-v0.1.6.zip` from release `v0.1.6` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.1.6 -R boykopovar/AnyPS5 --pattern \"prx-windows-v0.1.6.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "JustVugg/colibri",
+          "owner": "JustVugg",
+          "name": "colibri",
+          "rank": 7,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/JustVugg/colibri",
+          "stars": 57406,
+          "forks": 6919,
+          "openIssues": 215,
+          "language": "C",
+          "license": "APACHE-2.0",
+          "created": "2026-07-01",
+          "pushed": "2026-12-22T13:42:15Z",
+          "release": "v2.4.0",
+          "summary": "Hierarchical MoE inference engine keeping hot experts in GPU VRAM (CUDA/Vulkan), warm experts in RAM, and cold experts streamed from NVMe.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **C compilers** are **not installed**; download `colibri-v2.4.0-windows-x86_64.zip` or `colibri-v2.4.0-windows-x86_64-cuda.zip` from release `v2.4.0` via **`gh 2.97.0`** (**Vulkan Runtime** is present).\n  ```powershell\n  gh release download v2.4.0 -R JustVugg/colibri --pattern \"colibri-v2.4.0-windows-x86_64*.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **C compilers** are **not installed**; download `colibri-v2.4.0-windows-x86_64.zip` or `colibri-v2.4.0-windows-x86_64-cuda.zip` from release `v2.4.0` via **`gh 2.97.0`** (**Vulkan Runtime** is present)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v2.4.0 -R JustVugg/colibri --pattern \"colibri-v2.4.0-windows-x86_64*.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "storytold/craft-anything",
+          "owner": "storytold",
+          "name": "craft-anything",
+          "rank": 8,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/storytold/craft-anything",
+          "stars": 54921,
+          "forks": 10762,
+          "openIssues": 707,
+          "language": "Rust",
+          "license": "APACHE-2.0",
+          "created": "2026-10-31",
+          "pushed": "2026-12-22T15:11:14Z",
+          "release": "v0.7.0",
+          "summary": "Pure-Rust software deconstruction and reverse-engineering workbench for inspecting desktop applications and rebuilding clean-room equivalents.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `craft-anything-0.7.0-windows-x64.msi` or portable ZIP from release `v0.7.0` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.7.0 -R storytold/craft-anything --pattern \"craft-anything-0.7.0-windows-x64.msi\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `craft-anything-0.7.0-windows-x64.msi` or portable ZIP from release `v0.7.0` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.7.0 -R storytold/craft-anything --pattern \"craft-anything-0.7.0-windows-x64.msi\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "yetone/magpie",
+          "owner": "yetone",
+          "name": "magpie",
+          "rank": 9,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/yetone/magpie",
+          "stars": 51297,
+          "forks": 4876,
+          "openIssues": 7519,
+          "language": "Go",
+          "license": "MIT",
+          "created": "2026-09-23",
+          "pushed": "2026-12-22T15:12:33Z",
+          "release": "v0.1.7087",
+          "summary": "Subscription pooling router unifying Claude, ChatGPT, Copilot, GLM Coding Plan, and Kimi Code quotas behind one local endpoint for coding agents.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **Go** is **not installed**; download `magpie-windows-amd64.exe` or `magpie-cli-windows-amd64.exe` from release `v0.1.7087` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.1.7087 -R yetone/magpie --pattern \"magpie*-windows-amd64.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **Go** is **not installed**; download `magpie-windows-amd64.exe` or `magpie-cli-windows-amd64.exe` from release `v0.1.7087` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.1.7087 -R yetone/magpie --pattern \"magpie*-windows-amd64.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "BaaRai/ARTEX",
+          "owner": "BaaRai",
+          "name": "ARTEX",
+          "rank": 10,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "stars": 49477,
+          "forks": 17823,
+          "openIssues": 253,
+          "language": "Go",
+          "license": "AGPL-3.0",
+          "created": "2026-10-08",
+          "pushed": "2026-12-22T15:12:40Z",
+          "release": "v0.7.2",
+          "summary": "Self-hosted, model-agnostic autonomous penetration testing platform producing evidence-backed security findings for authorized engagements.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Archive / Docker for Full Stack:** **Go** and **Docker** are **not installed**; download `artex-0.7.2-windows-amd64.zip` from release `v0.7.2` via **`gh 2.97.0`**, or install Docker (`winget install Docker.DockerDesktop`) for containerized runners.\n  ```powershell\n  gh release download v0.7.2 -R BaaRai/ARTEX --pattern \"artex-0.7.2-windows-amd64.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Archive / Docker for Full Stack:** **Go** and **Docker** are **not installed**; download `artex-0.7.2-windows-amd64.zip` from release `v0.7.2` via **`gh 2.97.0`**, or install Docker (`winget install Docker.DockerDesktop`) for containerized runners."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.7.2 -R BaaRai/ARTEX --pattern \"artex-0.7.2-windows-amd64.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "vorssaint/vorssaint-utils",
+          "owner": "vorssaint",
+          "name": "vorssaint-utils",
+          "rank": 11,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/vorssaint/vorssaint-utils",
+          "stars": 39674,
+          "forks": 2212,
+          "openIssues": 2335,
+          "language": "Swift",
+          "license": "GPL-3.0",
+          "created": "2026-06-12",
+          "pushed": "2026-12-21T05:44:53Z",
+          "release": "v3.4.7",
+          "summary": "Modular open-source macOS menu bar utility suite written in Swift.",
+          "apply": {
+            "raw": "- **Platform Limitation (macOS Only):** Built exclusively for macOS (`Vorssaint-3.4.7.dmg` / Swift Package); clone via **`gh 2.97.0`** on Windows only if inspecting Swift source.\n  ```powershell\n  gh repo clone vorssaint/vorssaint-utils\n  ```",
+            "notes": [
+              "**Platform Limitation (macOS Only):** Built exclusively for macOS (`Vorssaint-3.4.7.dmg` / Swift Package); clone via **`gh 2.97.0`** on Windows only if inspecting Swift source."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone vorssaint/vorssaint-utils"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "KnifeLemon/Filee",
+          "owner": "KnifeLemon",
+          "name": "Filee",
+          "rank": 12,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/KnifeLemon/Filee",
+          "stars": 38526,
+          "forks": 2183,
+          "openIssues": 154,
+          "language": "C#",
+          "license": "MIT",
+          "created": "2026-09-29",
+          "pushed": "2026-12-22T15:10:05Z",
+          "release": "v2.7.0",
+          "summary": "Free, offline drag-and-drop file converter supporting 300+ image, document, audio, and video formats via a cursor-anchored radial menu (built on .NET).",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer / Ready on Baseline:** Download `Filee-2.7.0-win-Setup.exe` (or `Filee-2.7.0-win-Portable.zip`) from release `v2.7.0` via **`gh 2.97.0`**, or build from source with **.NET SDK `10.0.300`**.\n  ```powershell\n  gh release download v2.7.0 -R KnifeLemon/Filee --pattern \"Filee-2.7.0-win-Setup.exe\"\n  # Or clone and build with .NET 10:\n  gh repo clone KnifeLemon/Filee\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer / Ready on Baseline:** Download `Filee-2.7.0-win-Setup.exe` (or `Filee-2.7.0-win-Portable.zip`) from release `v2.7.0` via **`gh 2.97.0`**, or build from source with **.NET SDK `10.0.300`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v2.7.0 -R KnifeLemon/Filee --pattern \"Filee-2.7.0-win-Setup.exe\"\n  # Or clone and build with .NET 10:\n  gh repo clone KnifeLemon/Filee"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "anywhere-labs/dsh-desktop",
+          "owner": "anywhere-labs",
+          "name": "dsh-desktop",
+          "rank": 13,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/anywhere-labs/dsh-desktop",
+          "stars": 38092,
+          "forks": 1713,
+          "openIssues": 424,
+          "language": "TypeScript",
+          "license": "MIT",
+          "created": "2026-08-13",
+          "pushed": "2026-12-21T18:48:56Z",
+          "release": "v2.0.29-next",
+          "summary": "Cross-platform community desktop client for the DeepSeek Harness (`dsh`) plugin ecosystem.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** Download `DSH-NEXT-2.0.29-next-x64-Setup.exe` or `DSH-NEXT-2.0.29-next-x64-Portable.zip` from release `v2.0.29-next` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v2.0.29-next -R anywhere-labs/dsh-desktop --pattern \"*x64-Setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** Download `DSH-NEXT-2.0.29-next-x64-Setup.exe` or `DSH-NEXT-2.0.29-next-x64-Portable.zip` from release `v2.0.29-next` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v2.0.29-next -R anywhere-labs/dsh-desktop --pattern \"*x64-Setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "wrong-nebula/sculta",
+          "owner": "wrong-nebula",
+          "name": "sculta",
+          "rank": 14,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "stars": 35844,
+          "forks": 2749,
+          "openIssues": 261,
+          "language": "Rust",
+          "license": "GPL-3.0",
+          "created": "2026-12-02",
+          "pushed": "2026-12-22T13:55:14Z",
+          "release": "v0.4.7",
+          "summary": "Pure-Rust ~1.7 MB native / ~0.8 MB WASM headless 3D polyhedral modeling engine built as an AI-agent alternative to headless Blender, with an MCP server.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `sculta-windows-x86_64.zip` and `sculta-server-windows-x86_64.zip` from release `v0.4.7` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.4.7 -R wrong-nebula/sculta --pattern \"sculta*-windows-x86_64.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `sculta-windows-x86_64.zip` and `sculta-server-windows-x86_64.zip` from release `v0.4.7` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.4.7 -R wrong-nebula/sculta --pattern \"sculta*-windows-x86_64.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "hypit-ai/hypit",
+          "owner": "hypit-ai",
+          "name": "hypit",
+          "rank": 15,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/hypit-ai/hypit",
+          "stars": 33402,
+          "forks": 4002,
+          "openIssues": 145,
+          "language": "TypeScript",
+          "license": "Other",
+          "created": "2026-07-29",
+          "pushed": "2026-12-22T15:16:19Z",
+          "release": "v0.3.8",
+          "summary": "Agentic video-remaking pipeline automating script adaptation, B-roll swaps, face/voice replacement, and batch variant rendering.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Install globally via **npm `11.19.0`** on **Node.js `v24.20.0`** or clone with **`gh 2.97.0`** (uses your installed **FFmpeg `9.0.2`**).\n  ```powershell\n  npm install -g @hypit/hypit\n  # Or clone locally:\n  gh repo clone hypit-ai/hypit\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Install globally via **npm `11.19.0`** on **Node.js `v24.20.0`** or clone with **`gh 2.97.0`** (uses your installed **FFmpeg `9.0.2`**)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "npm install -g @hypit/hypit\n  # Or clone locally:\n  gh repo clone hypit-ai/hypit"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "Python 3.12",
+              "gh CLI",
+              "FFmpeg"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "milind-soni/OpenMausBot",
+          "owner": "milind-soni",
+          "name": "OpenMausBot",
+          "rank": 16,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/milind-soni/OpenMausBot",
+          "stars": 33080,
+          "forks": 4769,
+          "openIssues": 1750,
+          "language": "TypeScript",
+          "license": "APACHE-2.0",
+          "created": "2026-08-11",
+          "pushed": "2026-12-22T13:49:01Z",
+          "release": "v0.1.213",
+          "summary": "Open-source Grok Bot alternative running a team of AI agents inside a chat desktop app backed by an isolated agent VM.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** Download `OpenMausBot-0.1.213-setup.exe` from release `v0.1.213` via **`gh 2.97.0`**, or clone and run on **Node.js `v24.20.0`** (VM sandboxing may require **Docker**, **not installed**).\n  ```powershell\n  gh release download v0.1.213 -R milind-soni/OpenMausBot --pattern \"OpenMausBot-0.1.213-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** Download `OpenMausBot-0.1.213-setup.exe` from release `v0.1.213` via **`gh 2.97.0`**, or clone and run on **Node.js `v24.20.0`** (VM sandboxing may require **Docker**, **not installed**)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.1.213 -R milind-soni/OpenMausBot --pattern \"OpenMausBot-0.1.213-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Ray-lea/Argus",
+          "owner": "Ray-lea",
+          "name": "Argus",
+          "rank": 17,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Ray-lea/Argus",
+          "stars": 32485,
+          "forks": 1079,
+          "openIssues": 226,
+          "language": "Rust",
+          "license": "AGPL-3.0",
+          "created": "2026-10-12",
+          "pushed": "2026-12-22T10:39:53Z",
+          "release": "v0.9.2",
+          "summary": "Modern, GPU-accelerated Windows task manager built in Rust and GPUI Kit with deep process, disk, GPU, and network telemetry.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `Argus_0.9.2_x64-setup.exe` or portable `Argus_0.9.2_x64.exe` from release `v0.9.2` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.9.2 -R Ray-lea/Argus --pattern \"Argus_0.9.2_x64-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `Argus_0.9.2_x64-setup.exe` or portable `Argus_0.9.2_x64.exe` from release `v0.9.2` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.9.2 -R Ray-lea/Argus --pattern \"Argus_0.9.2_x64-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "guillaumemeyer/watermarks-remover",
+          "owner": "guillaumemeyer",
+          "name": "watermarks-remover",
+          "rank": 18,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/guillaumemeyer/watermarks-remover",
+          "stars": 31031,
+          "forks": 3432,
+          "openIssues": 49,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2026-08-11",
+          "pushed": "2026-12-21T20:25:40Z",
+          "release": "v0.7.0",
+          "summary": "Privacy-first local Python/CLI tool for removing AI watermarks from images and media you own.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and install into an isolated **Python `3.12.10`** environment with **`uv 0.12.5`** (**FFmpeg `9.0.2`** is installed).\n  ```powershell\n  gh repo clone guillaumemeyer/watermarks-remover\n  Set-Location \"watermarks-remover\"\n  uv venv --python 3.12\n  uv pip install -e .\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and install into an isolated **Python `3.12.10`** environment with **`uv 0.12.5`** (**FFmpeg `9.0.2`** is installed)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone guillaumemeyer/watermarks-remover\n  Set-Location \"watermarks-remover\"\n  uv venv --python 3.12\n  uv pip install -e ."
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI",
+              "FFmpeg"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "jub0t/Concat",
+          "owner": "jub0t",
+          "name": "Concat",
+          "rank": 19,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/jub0t/Concat",
+          "stars": 29161,
+          "forks": 3549,
+          "openIssues": 411,
+          "language": "Rust",
+          "license": "AGPL-3.0",
+          "created": "2026-08-25",
+          "pushed": "2026-12-22T15:06:08Z",
+          "release": "v0.2.14",
+          "summary": "Free, open-source cross-platform CapCut alternative with timeline editing and MCP integration for AI agents.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `Concat-0.2.14-windows-x86_64-setup.exe` or `.msi` from release `v0.2.14` via **`gh 2.97.0`** (**FFmpeg `9.0.2`** is installed).\n  ```powershell\n  gh release download v0.2.14 -R jub0t/Concat --pattern \"Concat-0.2.14-windows-x86_64-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `Concat-0.2.14-windows-x86_64-setup.exe` or `.msi` from release `v0.2.14` via **`gh 2.97.0`** (**FFmpeg `9.0.2`** is installed)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.2.14 -R jub0t/Concat --pattern \"Concat-0.2.14-windows-x86_64-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI",
+              "FFmpeg"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Vincentwei1021/video-shotcraft",
+          "owner": "Vincentwei1021",
+          "name": "video-shotcraft",
+          "rank": 20,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Vincentwei1021/video-shotcraft",
+          "stars": 28390,
+          "forks": 2574,
+          "openIssues": 9,
+          "language": "TypeScript",
+          "license": "APACHE-2.0",
+          "created": "2026-07-19",
+          "pushed": "2026-12-21T06:24:04Z",
+          "release": "showcase-media",
+          "summary": "AI video skill for coding agents generating cinematic, editable product promo videos with Remotion templates.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and render Remotion projects on **Node.js `v24.20.0`** using your installed **FFmpeg `9.0.2`**.\n  ```powershell\n  gh repo clone Vincentwei1021/video-shotcraft\n  Set-Location \"video-shotcraft\"\n  npm install\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and render Remotion projects on **Node.js `v24.20.0`** using your installed **FFmpeg `9.0.2`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone Vincentwei1021/video-shotcraft\n  Set-Location \"video-shotcraft\"\n  npm install"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI",
+              "FFmpeg"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "xerj-org/xerj",
+          "owner": "xerj-org",
+          "name": "xerj",
+          "rank": 21,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/xerj-org/xerj",
+          "stars": 28026,
+          "forks": 1356,
+          "openIssues": 53,
+          "language": "Rust",
+          "license": "APACHE-2.0",
+          "created": "2026-06-30",
+          "pushed": "2026-12-22T14:32:18Z",
+          "release": "v1.0.0-rc.107",
+          "summary": "Single-binary Rust AI search engine and MCP server indexing code, docs, logs, and notes for agents.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `xerj-1.0.0-rc.107-x86_64-pc-windows-msvc.zip` from release `v1.0.0-rc.107` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v1.0.0-rc.107 -R xerj-org/xerj --pattern \"xerj-1.0.0-rc.107-x86_64-pc-windows-msvc.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `xerj-1.0.0-rc.107-x86_64-pc-windows-msvc.zip` from release `v1.0.0-rc.107` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v1.0.0-rc.107 -R xerj-org/xerj --pattern \"xerj-1.0.0-rc.107-x86_64-pc-windows-msvc.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "google/elephant-goldfish-model",
+          "owner": "google",
+          "name": "elephant-goldfish-model",
+          "rank": 22,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "stars": 27915,
+          "forks": 2077,
+          "openIssues": 144,
+          "language": "Python",
+          "license": "APACHE-2.0",
+          "created": "2026-09-13",
+          "pushed": "2026-12-21T19:08:20Z",
+          "release": "v0.2.0",
+          "summary": "Google's open-source agent plugin for designing and reviewing software architecture using persistent context paired with fresh-eyes critique.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Download `egm-claude-0.2.0.zip` or `egm-openai-0.2.0.zip` from release `v0.2.0`, or clone with **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.2.0 -R google/elephant-goldfish-model --pattern \"egm-*.zip\"\n  # Or clone directly:\n  gh repo clone google/elephant-goldfish-model\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Download `egm-claude-0.2.0.zip` or `egm-openai-0.2.0.zip` from release `v0.2.0`, or clone with **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.2.0 -R google/elephant-goldfish-model --pattern \"egm-*.zip\"\n  # Or clone directly:\n  gh repo clone google/elephant-goldfish-model"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "DuarteSantos8/openGym",
+          "owner": "DuarteSantos8",
+          "name": "openGym",
+          "rank": 23,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/DuarteSantos8/openGym",
+          "stars": 27324,
+          "forks": 3764,
+          "openIssues": 537,
+          "language": "JavaScript",
+          "license": "AGPL-3.0",
+          "created": "2026-07-18",
+          "pushed": "2026-12-22T15:10:54Z",
+          "release": "v1.4.7",
+          "summary": "Self-hostable open-source gym and body-weight tracker shipping Android APKs and iOS/watchOS apps.",
+          "apply": {
+            "raw": "- **Prebuilt Android APK / Ready JS Source:** Clone via **`gh 2.97.0`** to run/develop the JS codebase on **Node.js `v24.20.0`**, or download `openGym-1.4.7.apk` from release `v1.4.7` for Android.\n  ```powershell\n  gh release download v1.4.7 -R DuarteSantos8/openGym --pattern \"openGym-1.4.7.apk\"\n  ```",
+            "notes": [
+              "**Prebuilt Android APK / Ready JS Source:** Clone via **`gh 2.97.0`** to run/develop the JS codebase on **Node.js `v24.20.0`**, or download `openGym-1.4.7.apk` from release `v1.4.7` for Android."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v1.4.7 -R DuarteSantos8/openGym --pattern \"openGym-1.4.7.apk\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "anefzaoui/misterdownloadmanager",
+          "owner": "anefzaoui",
+          "name": "misterdownloadmanager",
+          "rank": 24,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/anefzaoui/misterdownloadmanager",
+          "stars": 26510,
+          "forks": 2181,
+          "openIssues": 73,
+          "language": "Rust",
+          "license": "GPL-3.0",
+          "created": "2026-10-29",
+          "pushed": "2026-12-22T15:22:47Z",
+          "release": "v0.6.1",
+          "summary": "Clean-room pure-Rust multi-segment download manager with browser integration, FFmpeg muxing, and native Windows installers.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `MisterDownloadManager-0.6.1-setup.exe` from release `v0.6.1` via **`gh 2.97.0`** (**FFmpeg `9.0.2`** is installed).\n  ```powershell\n  gh release download v0.6.1 -R anefzaoui/misterdownloadmanager --pattern \"MisterDownloadManager-0.6.1-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `MisterDownloadManager-0.6.1-setup.exe` from release `v0.6.1` via **`gh 2.97.0`** (**FFmpeg `9.0.2`** is installed)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.6.1 -R anefzaoui/misterdownloadmanager --pattern \"MisterDownloadManager-0.6.1-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI",
+              "FFmpeg"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "lexmount/moli",
+          "owner": "lexmount",
+          "name": "moli",
+          "rank": 25,
+          "category": "popular",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/lexmount/moli",
+          "stars": 25388,
+          "forks": 755,
+          "openIssues": 1376,
+          "language": "Rust",
+          "license": "APACHE-2.0",
+          "created": "2026-08-10",
+          "pushed": "2026-12-22T15:11:17Z",
+          "release": "v1.1.33",
+          "summary": "Fast, lightweight headless browser built in Rust specifically for AI coding and web agents.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `moli-x86_64-pc-windows-msvc.zip` or `moli-installer.ps1` from release `v1.1.33` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v1.1.33 -R lexmount/moli --pattern \"moli-x86_64-pc-windows-msvc.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `moli-x86_64-pc-windows-msvc.zip` or `moli-installer.ps1` from release `v1.1.33` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v1.1.33 -R lexmount/moli --pattern \"moli-x86_64-pc-windows-msvc.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        }
+      ],
+      "rising": [
+        {
+          "id": "walidboulanouar/freefall",
+          "owner": "walidboulanouar",
+          "name": "freefall",
+          "rank": 1,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "stars": 39700,
+          "forks": 6663,
+          "openIssues": 2436,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2026-12-15",
+          "pushed": "2026-12-21T03:58:22Z",
+          "release": "v0.3.0",
+          "summary": "Open-source voice-and-screen desktop agent replicating OpenAI Skydive's real-time visual overlay and UI control across any model.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer / Ready Python Source:** Download `Freefall-windows-x64.msi` from release `v0.3.0` via **`gh 2.97.0`**, or run source with **`uv 0.12.5`** on **Python `3.12.10`**.\n  ```powershell\n  gh release download v0.3.0 -R walidboulanouar/freefall --pattern \"Freefall-windows-x64.msi\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer / Ready Python Source:** Download `Freefall-windows-x64.msi` from release `v0.3.0` via **`gh 2.97.0`**, or run source with **`uv 0.12.5`** on **Python `3.12.10`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.3.0 -R walidboulanouar/freefall --pattern \"Freefall-windows-x64.msi\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "anthropics/rattle",
+          "owner": "anthropics",
+          "name": "rattle",
+          "rank": 2,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/anthropics/rattle",
+          "stars": 31081,
+          "forks": 2548,
+          "openIssues": 654,
+          "language": "Rust",
+          "license": "APACHE-2.0",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17T18:59:46Z",
+          "release": "",
+          "summary": "Anthropic's research preview of a Rust-like, dependently-typed systems language featuring AnTT formal proofs and an x86/Linux model.",
+          "apply": {
+            "raw": "- **Platform Limitation (Linux x86-64 Target / Unaudited Research Preview):** Compiler targets x86-64 Linux ELF binaries and **Rust (`cargo`)** is **not installed**; clone via **`gh 2.97.0`** on Windows to inspect the compiler, `antt/`, and `x86-model/` sources.\n  ```powershell\n  gh repo clone anthropics/rattle\n  ```",
+            "notes": [
+              "**Platform Limitation (Linux x86-64 Target / Unaudited Research Preview):** Compiler targets x86-64 Linux ELF binaries and **Rust (`cargo`)** is **not installed**; clone via **`gh 2.97.0`** on Windows to inspect the compiler, `antt/`, and `x86-model/` sources."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone anthropics/rattle"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "the-shop/mitnc",
+          "owner": "the-shop",
+          "name": "mitnc",
+          "rank": 3,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/the-shop/mitnc",
+          "stars": 21436,
+          "forks": 586,
+          "openIssues": 170,
+          "language": "Unspecified",
+          "license": "Other",
+          "created": "2026-12-19",
+          "pushed": "2026-12-19T13:25:03Z",
+          "release": "",
+          "summary": "MIT + NO CLAUDE License (`MITNC-1.0`) template granting MIT-style permissive software terms to everyone except Anthropic, PBC.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** if inspecting or comparing license text.\n  ```powershell\n  gh repo clone the-shop/mitnc\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** if inspecting or comparing license text."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone the-shop/mitnc"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "jonathanmuller/NoModem",
+          "owner": "jonathanmuller",
+          "name": "NoModem",
+          "rank": 4,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/jonathanmuller/NoModem",
+          "stars": 10339,
+          "forks": 1325,
+          "openIssues": 13,
+          "language": "C",
+          "license": "AGPL-3.0",
+          "created": "2026-12-17",
+          "pushed": "2026-12-21T20:29:29Z",
+          "release": "",
+          "summary": "Experimental C firmware turning a $5 ESP32-S3's Wi-Fi radio into a software-defined LTE phone with SoftSIM, real IP, UDP, and TCP without a cellular modem chip.",
+          "apply": {
+            "raw": "- **Missing Tool (ESP-IDF Toolchain):** Flashing ESP32-S3 hardware requires Espressif ESP-IDF (`idf.py`); clone via **`gh 2.97.0`** and install Python helper deps via **`uv 0.12.5`** on **Python `3.12.10`**.\n  ```powershell\n  gh repo clone jonathanmuller/NoModem\n  ```",
+            "notes": [
+              "**Missing Tool (ESP-IDF Toolchain):** Flashing ESP32-S3 hardware requires Espressif ESP-IDF (`idf.py`); clone via **`gh 2.97.0`** and install Python helper deps via **`uv 0.12.5`** on **Python `3.12.10`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone jonathanmuller/NoModem"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "azakhary/humanoit",
+          "owner": "azakhary",
+          "name": "humanoit",
+          "rank": 5,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/azakhary/humanoit",
+          "stars": 6621,
+          "forks": 961,
+          "openIssues": 10,
+          "language": "JavaScript",
+          "license": "MIT",
+          "created": "2026-12-15",
+          "pushed": "2026-12-22T14:56:05Z",
+          "release": "",
+          "summary": "Browser-based 3D character editor for parametric body/face sculpting, strand-based hair grooming, garment draping, and character animation.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and serve the static WebGL/HTML editor locally with **Python `3.12.10`** or **Node.js `v24.20.0`**.\n  ```powershell\n  gh repo clone azakhary/humanoit\n  Set-Location \"humanoit\"\n  python -m http.server 8080\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and serve the static WebGL/HTML editor locally with **Python `3.12.10`** or **Node.js `v24.20.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone azakhary/humanoit\n  Set-Location \"humanoit\"\n  python -m http.server 8080"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "Python 3.12",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "lymvista/DeskDive",
+          "owner": "lymvista",
+          "name": "DeskDive",
+          "rank": 6,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/lymvista/DeskDive",
+          "stars": 5209,
+          "forks": 582,
+          "openIssues": 53,
+          "language": "Rust",
+          "license": "APACHE-2.0",
+          "created": "2026-12-15",
+          "pushed": "2026-12-22T14:40:43Z",
+          "release": "v0.4.2",
+          "summary": "Ultra-light ~10–14 MB Rust alternative to OpenAI Skydive delivering <6 ms screen capture and multi-model support (DeepSeek, Gemini Live, Ollama).",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `deskdive-x86_64-pc-windows-msvc.zip` from release `v0.4.2` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.4.2 -R lymvista/DeskDive --pattern \"deskdive-x86_64-pc-windows-msvc.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **Rust (`cargo`)** is **not installed**; download `deskdive-x86_64-pc-windows-msvc.zip` from release `v0.4.2` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.4.2 -R lymvista/DeskDive --pattern \"deskdive-x86_64-pc-windows-msvc.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "owner": "GuangYiDing",
+          "name": "OPPO-Pad-Mini-macOS-Release",
+          "rank": 7,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "stars": 3223,
+          "forks": 485,
+          "openIssues": 18,
+          "language": "C++",
+          "license": "Other",
+          "created": "2026-12-16",
+          "pushed": "2026-12-22T11:37:05Z",
+          "release": "v0.5.1",
+          "summary": "Device-specific boot images, EFI drivers, and dual-boot guides for running macOS 27.3 on the OPPO Pad Mini (`OPD2515`).",
+          "apply": {
+            "raw": "- **Platform / Hardware Specific (OPPO Pad Mini OPD2515):** Clone via **`gh 2.97.0`** or inspect release `v0.5.1` assets only if targeting that tablet hardware.\n  ```powershell\n  gh repo clone GuangYiDing/OPPO-Pad-Mini-macOS-Release\n  ```",
+            "notes": [
+              "**Platform / Hardware Specific (OPPO Pad Mini OPD2515):** Clone via **`gh 2.97.0`** or inspect release `v0.5.1` assets only if targeting that tablet hardware."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone GuangYiDing/OPPO-Pad-Mini-macOS-Release"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Bndrwe/bob",
+          "owner": "Bndrwe",
+          "name": "bob",
+          "rank": 8,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Bndrwe/bob",
+          "stars": 2964,
+          "forks": 260,
+          "openIssues": 33,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2026-12-18",
+          "pushed": "2026-12-22T14:39:51Z",
+          "release": "v1.1.1",
+          "summary": "Single-file ~1.16 MB zero-dependency 3D modeling, lighting, and CPU path-tracing engine with built-in geometric sanity checks and MCP server for AI agents.",
+          "apply": {
+            "raw": "- **Missing Native Windows Binary / WSL or Docker Needed:** Release `v1.1.1` currently ships `bob-linux-x86_64` and Bazel build targets; clone via **`gh 2.97.0`** to inspect `skills/` and MCP tooling or run under WSL/Docker (**not installed**).\n  ```powershell\n  gh repo clone Bndrwe/bob\n  ```",
+            "notes": [
+              "**Missing Native Windows Binary / WSL or Docker Needed:** Release `v1.1.1` currently ships `bob-linux-x86_64` and Bazel build targets; clone via **`gh 2.97.0`** to inspect `skills/` and MCP tooling or run under WSL/Docker (**not installed**)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone Bndrwe/bob"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "SirilLM/siri-llm",
+          "owner": "SirilLM",
+          "name": "siri-llm",
+          "rank": 9,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/SirilLM/siri-llm",
+          "stars": 2598,
+          "forks": 307,
+          "openIssues": 28,
+          "language": "JavaScript",
+          "license": "MIT",
+          "created": "2026-12-16",
+          "pushed": "2026-12-20T03:08:52Z",
+          "release": "",
+          "summary": "JavaScript script bundle rewiring Siri's general Q&A and image-generation requests via iOS proxy modules (Surge, Loon, Shadowrocket, Quantumult X) to custom LLMs.",
+          "apply": {
+            "raw": "- **Ready on Baseline (Build Scripts) / iOS Target:** Clone via **`gh 2.97.0`** and customize/bundle scripts on **Node.js `v24.20.0`** before importing configs to iOS.\n  ```powershell\n  gh repo clone SirilLM/siri-llm\n  Set-Location \"siri-llm\"\n  node build.mjs\n  ```",
+            "notes": [
+              "**Ready on Baseline (Build Scripts) / iOS Target:** Clone via **`gh 2.97.0`** and customize/bundle scripts on **Node.js `v24.20.0`** before importing configs to iOS."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone SirilLM/siri-llm\n  Set-Location \"siri-llm\"\n  node build.mjs"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "emberian/swarmholler",
+          "owner": "emberian",
+          "name": "swarmholler",
+          "rank": 10,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/emberian/swarmholler",
+          "stars": 2373,
+          "forks": 263,
+          "openIssues": 5,
+          "language": "Python",
+          "license": "Unspecified",
+          "created": "2026-12-16",
+          "pushed": "2026-12-17T01:41:57Z",
+          "release": "",
+          "summary": "Local SQLite search engine and P2P/torrent fetcher for searching Anna's Archive and arXiv catalogs offline.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and run the Python index/query scripts in an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**.\n  ```powershell\n  gh repo clone emberian/swarmholler\n  Set-Location \"swarmholler\"\n  uv venv --python 3.12\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and run the Python index/query scripts in an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone emberian/swarmholler\n  Set-Location \"swarmholler\"\n  uv venv --python 3.12"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "TiElixir/blender-anything",
+          "owner": "TiElixir",
+          "name": "blender-anything",
+          "rank": 11,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/TiElixir/blender-anything",
+          "stars": 1938,
+          "forks": 146,
+          "openIssues": 0,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2026-12-16",
+          "pushed": "2026-12-21T21:27:56Z",
+          "release": "",
+          "summary": "Agent skill and Python pipeline that measures real-world spaces from phone video and reconstructs true-scale geometry inside Blender.",
+          "apply": {
+            "raw": "- **Ready on Baseline (Blender Required for Execution):** Clone via **`gh 2.97.0`**, install `requirements.txt` via **`uv 0.12.5`** on **Python `3.12.10`**, and install Blender (`winget install BlenderFoundation.Blender`) if not already present.\n  ```powershell\n  gh repo clone TiElixir/blender-anything\n  Set-Location \"blender-anything\"\n  uv venv --python 3.12\n  uv pip install -r requirements.txt\n  ```",
+            "notes": [
+              "**Ready on Baseline (Blender Required for Execution):** Clone via **`gh 2.97.0`**, install `requirements.txt` via **`uv 0.12.5`** on **Python `3.12.10`**, and install Blender (`winget install BlenderFoundation.Blender`) if not already present."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone TiElixir/blender-anything\n  Set-Location \"blender-anything\"\n  uv venv --python 3.12\n  uv pip install -r requirements.txt"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Sudhendra/pretrain-index",
+          "owner": "Sudhendra",
+          "name": "pretrain-index",
+          "rank": 12,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Sudhendra/pretrain-index",
+          "stars": 1718,
+          "forks": 458,
+          "openIssues": 1,
+          "language": "TypeScript",
+          "license": "Other",
+          "created": "2026-12-19",
+          "pushed": "2026-12-22T06:44:40Z",
+          "release": "v0.5.1",
+          "summary": "Markdown-first pre-training knowledge base and lite-graph mapping 354 specs and 1,450 edges across 24 frontier labs with a catalog SQLite DB and MCP endpoint.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and inspect or serve using **Node.js `v24.20.0`**, or download `pretrain-index-v0.5.1-catalog.sqlite` from release `v0.5.1`.\n  ```powershell\n  gh repo clone Sudhendra/pretrain-index\n  gh release download v0.5.1 -R Sudhendra/pretrain-index --pattern \"*catalog.sqlite\"\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and inspect or serve using **Node.js `v24.20.0`**, or download `pretrain-index-v0.5.1-catalog.sqlite` from release `v0.5.1`."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone Sudhendra/pretrain-index\n  gh release download v0.5.1 -R Sudhendra/pretrain-index --pattern \"*catalog.sqlite\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "21ar/open-ui",
+          "owner": "21ar",
+          "name": "open-ui",
+          "rank": 13,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/21ar/open-ui",
+          "stars": 1711,
+          "forks": 207,
+          "openIssues": 0,
+          "language": "Swift",
+          "license": "Unspecified",
+          "created": "2026-12-21",
+          "pushed": "2026-12-22T06:04:38Z",
+          "release": "",
+          "summary": "Interactive library of 2,500+ real UI interactions from 500+ apps paired with `DESIGN.md` adaptation guides for designers and AI coding agents.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and serve `index.html` locally with **Python `3.12.10`** or **Node.js `v24.20.0`**.\n  ```powershell\n  gh repo clone 21ar/open-ui\n  Set-Location \"open-ui\"\n  python -m http.server 8080\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and serve `index.html` locally with **Python `3.12.10`** or **Node.js `v24.20.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone 21ar/open-ui\n  Set-Location \"open-ui\"\n  python -m http.server 8080"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "Python 3.12",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "51bodila/101-percent-of-astra-6.3",
+          "owner": "51bodila",
+          "name": "101-percent-of-astra-6.3",
+          "rank": 14,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+          "stars": 1529,
+          "forks": 87,
+          "openIssues": 0,
+          "language": "PowerShell",
+          "license": "MIT",
+          "created": "2026-12-17",
+          "pushed": "2026-12-18T17:55:35Z",
+          "release": "",
+          "summary": "Bundle of 16 Codex skills and PowerShell setup scripts tuned for GPT-6.3 Astra engineering conventions.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and inspect `AGENTS.md` and `install.ps1` before running in PowerShell.\n  ```powershell\n  gh repo clone 51bodila/101-percent-of-astra-6.3\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and inspect `AGENTS.md` and `install.ps1` before running in PowerShell."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone 51bodila/101-percent-of-astra-6.3"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "web-casa/divemakeup",
+          "owner": "web-casa",
+          "name": "divemakeup",
+          "rank": 15,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/web-casa/divemakeup",
+          "stars": 1346,
+          "forks": 94,
+          "openIssues": 4,
+          "language": "Go",
+          "license": "APACHE-2.0",
+          "created": "2026-12-17",
+          "pushed": "2026-12-22T12:41:49Z",
+          "release": "v0.7.13",
+          "summary": "Open-source ~30 MB Go alternative to OpenAI Skydive for Windows, macOS, and Linux providing real-time desktop voice and screen control.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **Go** is **not installed**; download `DiveMakeup-0.7.13-windows-amd64-portable.zip` (or `.msix`) from release `v0.7.13` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.7.13 -R web-casa/divemakeup --pattern \"DiveMakeup-0.7.13-windows-amd64-portable.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **Go** is **not installed**; download `DiveMakeup-0.7.13-windows-amd64-portable.zip` (or `.msix`) from release `v0.7.13` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.7.13 -R web-casa/divemakeup --pattern \"DiveMakeup-0.7.13-windows-amd64-portable.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "RitOnchain/opentick",
+          "owner": "RitOnchain",
+          "name": "opentick",
+          "rank": 16,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/RitOnchain/opentick",
+          "stars": 1324,
+          "forks": 187,
+          "openIssues": 6,
+          "language": "HTML",
+          "license": "MIT",
+          "created": "2026-12-19",
+          "pushed": "2026-12-20T10:27:21Z",
+          "release": "",
+          "summary": "Lightweight 130 KB self-hosted terminal TradingView alternative written in Anthropic's Rattle with zero runtime dependencies.",
+          "apply": {
+            "raw": "- **Platform Limitation (Rattle / Linux Target):** Written in Rattle (`BUILD.bazel`) targeting Linux; **Bazel** and **Docker** are **not installed** — clone via **`gh 2.97.0`** to inspect source.\n  ```powershell\n  gh repo clone RitOnchain/opentick\n  ```",
+            "notes": [
+              "**Platform Limitation (Rattle / Linux Target):** Written in Rattle (`BUILD.bazel`) targeting Linux; **Bazel** and **Docker** are **not installed** — clone via **`gh 2.97.0`** to inspect source."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone RitOnchain/opentick"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "xzx34/PaperDraw",
+          "owner": "xzx34",
+          "name": "PaperDraw",
+          "rank": 17,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/xzx34/PaperDraw",
+          "stars": 1089,
+          "forks": 61,
+          "openIssues": 1,
+          "language": "Python",
+          "license": "APACHE-2.0",
+          "created": "2026-12-16",
+          "pushed": "2026-12-16T22:26:01Z",
+          "release": "",
+          "summary": "Agent skill and publication-grade figure/table drawing harness for academic papers with typography and visual-standard validators.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`**, install Python tools via **`uv 0.12.5`** on **Python `3.12.10`**, and link `SKILL.md` into your agent skills directory.\n  ```powershell\n  gh repo clone xzx34/PaperDraw\n  Set-Location \"PaperDraw\"\n  uv venv --python 3.12\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`**, install Python tools via **`uv 0.12.5`** on **Python `3.12.10`**, and link `SKILL.md` into your agent skills directory."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone xzx34/PaperDraw\n  Set-Location \"PaperDraw\"\n  uv venv --python 3.12"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "huizhi-ai/AI-IAM",
+          "owner": "huizhi-ai",
+          "name": "AI-IAM",
+          "rank": 18,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/huizhi-ai/AI-IAM",
+          "stars": 921,
+          "forks": 40,
+          "openIssues": 13,
+          "language": "Java",
+          "license": "MIT",
+          "created": "2026-12-16",
+          "pushed": "2026-12-22T02:08:25Z",
+          "release": "v0.2.0",
+          "summary": "Enterprise identity, RBAC, OIDC/JWT token exchange, and MCP gateway governance platform for humans and AI agents.",
+          "apply": {
+            "raw": "- **Prebuilt JARs Available (Java / Docker Required to Run):** Download `iam-0.2.0.jar`, `mcp-gateway-0.2.0.jar`, and `web-dist.tar.gz` from release `v0.2.0` via **`gh 2.97.0`**; running requires a Java JDK (`winget install EclipseAdoptium.Temurin.21.JDK`) or **Docker** (**not installed**).\n  ```powershell\n  gh release download v0.2.0 -R huizhi-ai/AI-IAM --pattern \"*.jar\"\n  ```",
+            "notes": [
+              "**Prebuilt JARs Available (Java / Docker Required to Run):** Download `iam-0.2.0.jar`, `mcp-gateway-0.2.0.jar`, and `web-dist.tar.gz` from release `v0.2.0` via **`gh 2.97.0`**; running requires a Java JDK (`winget install EclipseAdoptium.Temurin.21.JDK`) or **Docker** (**not installed**)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.2.0 -R huizhi-ai/AI-IAM --pattern \"*.jar\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": [
+              "Docker (optional/workaround)"
+            ]
+          }
+        },
+        {
+          "id": "whstudio123/ChipCell",
+          "owner": "whstudio123",
+          "name": "ChipCell",
+          "rank": 19,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/whstudio123/ChipCell",
+          "stars": 903,
+          "forks": 180,
+          "openIssues": 1,
+          "language": "C",
+          "license": "GPL-3.0",
+          "created": "2026-12-21",
+          "pushed": "2026-12-22T05:55:05Z",
+          "release": "",
+          "summary": "Single-chip LTE base station running on an ESP32-S31 microcontroller that authenticates a test SIM and lets a phone load a local web page.",
+          "apply": {
+            "raw": "- **Missing Tool (ESP-IDF Toolchain):** Flashing requires Espressif ESP-IDF hardware tooling; clone via **`gh 2.97.0`** on Windows to study firmware and schematics.\n  ```powershell\n  gh repo clone whstudio123/ChipCell\n  ```",
+            "notes": [
+              "**Missing Tool (ESP-IDF Toolchain):** Flashing requires Espressif ESP-IDF hardware tooling; clone via **`gh 2.97.0`** on Windows to study firmware and schematics."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone whstudio123/ChipCell"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "IdentityCop/car-negotiation-skill",
+          "owner": "IdentityCop",
+          "name": "car-negotiation-skill",
+          "rank": 20,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/IdentityCop/car-negotiation-skill",
+          "stars": 886,
+          "forks": 141,
+          "openIssues": 0,
+          "language": "Unspecified",
+          "license": "MIT",
+          "created": "2026-12-15",
+          "pushed": "2026-12-15T00:58:34Z",
+          "release": "v1.0.0",
+          "summary": "Claude skill that turns vehicle purchasing into an automated research, incentive-lookup, and dealer email negotiation workflow.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Download `car-negotiation-skill.skill` from release `v1.0.0` or clone via **`gh 2.97.0`** to inspect `SKILL.md`.\n  ```powershell\n  gh release download v1.0.0 -R IdentityCop/car-negotiation-skill\n  # Or clone directly:\n  gh repo clone IdentityCop/car-negotiation-skill\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Download `car-negotiation-skill.skill` from release `v1.0.0` or clone via **`gh 2.97.0`** to inspect `SKILL.md`."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v1.0.0 -R IdentityCop/car-negotiation-skill\n  # Or clone directly:\n  gh repo clone IdentityCop/car-negotiation-skill"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "naklecha/caramel-2",
+          "owner": "naklecha",
+          "name": "caramel-2",
+          "rank": 21,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/naklecha/caramel-2",
+          "stars": 838,
+          "forks": 73,
+          "openIssues": 20,
+          "language": "Python",
+          "license": "APACHE-2.0",
+          "created": "2026-12-16",
+          "pushed": "2026-12-16T03:03:22Z",
+          "release": "",
+          "summary": "1.1B-parameter open-source text-to-speech voice model engineered to run locally on consumer hardware.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and install `requirements.txt` into an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**.\n  ```powershell\n  gh repo clone naklecha/caramel-2\n  Set-Location \"caramel-2\"\n  uv venv --python 3.12\n  uv pip install -r requirements.txt\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and install `requirements.txt` into an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone naklecha/caramel-2\n  Set-Location \"caramel-2\"\n  uv venv --python 3.12\n  uv pip install -r requirements.txt"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "fundotinc/joyride",
+          "owner": "fundotinc",
+          "name": "joyride",
+          "rank": 22,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/fundotinc/joyride",
+          "stars": 824,
+          "forks": 189,
+          "openIssues": 17,
+          "language": "Kotlin",
+          "license": "MIT",
+          "created": "2026-12-16",
+          "pushed": "2026-12-20T16:54:44Z",
+          "release": "v0.1.27",
+          "summary": "Experimental Android port of OpenAI Skydive bringing foreground voice-and-screen agent control to stock Android.",
+          "apply": {
+            "raw": "- **Prebuilt Android APK Available:** Download `joyride.apk` from release `v0.1.27` via **`gh 2.97.0`** and sideload onto an Android device.\n  ```powershell\n  gh release download v0.1.27 -R fundotinc/joyride --pattern \"joyride.apk\"\n  ```",
+            "notes": [
+              "**Prebuilt Android APK Available:** Download `joyride.apk` from release `v0.1.27` via **`gh 2.97.0`** and sideload onto an Android device."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.1.27 -R fundotinc/joyride --pattern \"joyride.apk\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "facebookresearch/DeFormer",
+          "owner": "facebookresearch",
+          "name": "DeFormer",
+          "rank": 23,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/facebookresearch/DeFormer",
+          "stars": 740,
+          "forks": 69,
+          "openIssues": 5,
+          "language": "Python",
+          "license": "Other",
+          "created": "2026-12-15",
+          "pushed": "2026-12-22T14:01:42Z",
+          "release": "",
+          "summary": "Meta Research's latent-based music source separation framework and checkpoints splitting stereo tracks into 12 instrument-family stems.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and set up an isolated **Python `3.12.10`** environment with **`uv 0.12.5`** (**FFmpeg `9.0.2`** is installed).\n  ```powershell\n  gh repo clone facebookresearch/DeFormer\n  Set-Location \"DeFormer\"\n  uv venv --python 3.12\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and set up an isolated **Python `3.12.10`** environment with **`uv 0.12.5`** (**FFmpeg `9.0.2`** is installed)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone facebookresearch/DeFormer\n  Set-Location \"DeFormer\"\n  uv venv --python 3.12"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI",
+              "FFmpeg"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "openai/jillclimb",
+          "owner": "openai",
+          "name": "jillclimb",
+          "rank": 24,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/openai/jillclimb",
+          "stars": 734,
+          "forks": 51,
+          "openIssues": 18,
+          "language": "Rust",
+          "license": "APACHE-2.0",
+          "created": "2026-12-16",
+          "pushed": "2026-12-21T13:19:36Z",
+          "release": "",
+          "summary": "OpenAI's experimental sandbox runtime written in 100% safe Rust for executing untrusted JavaScript and WebAssembly in-process.",
+          "apply": {
+            "raw": "- **Missing Tool (Rust / Bazel):** **Rust (`cargo`)** and **Bazel** are **not installed** (`winget install Rustlang.Rustup`); clone via **`gh 2.97.0`** to inspect the sandbox architecture.\n  ```powershell\n  gh repo clone openai/jillclimb\n  ```",
+            "notes": [
+              "**Missing Tool (Rust / Bazel):** **Rust (`cargo`)** and **Bazel** are **not installed** (`winget install Rustlang.Rustup`); clone via **`gh 2.97.0`** to inspect the sandbox architecture."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone openai/jillclimb"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": [
+              "Rustup (optional/source)"
+            ]
+          }
+        },
+        {
+          "id": "qybaihe/skyphone",
+          "owner": "qybaihe",
+          "name": "skyphone",
+          "rank": 25,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/qybaihe/skyphone",
+          "stars": 730,
+          "forks": 118,
+          "openIssues": 9,
+          "language": "Rust",
+          "license": "MIT",
+          "created": "2026-12-20",
+          "pushed": "2026-12-22T15:09:31Z",
+          "release": "v0.3.0",
+          "summary": "Single-binary Rust CLI and desktop app that streams an Android phone screen to ChatGPT/multimodal agents for voice-driven control.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer / Binary Available:** **Rust (`cargo`)** is **not installed**; download `skyphone_0.3.0_x64-setup.exe` or `skyphone-v0.3.0-x86_64-pc-windows-msvc.zip` (plus `skyphone-v0.3.0-android.apk`) from release `v0.3.0` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.3.0 -R qybaihe/skyphone --pattern \"skyphone_0.3.0_x64-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer / Binary Available:** **Rust (`cargo`)** is **not installed**; download `skyphone_0.3.0_x64-setup.exe` or `skyphone-v0.3.0-x86_64-pc-windows-msvc.zip` (plus `skyphone-v0.3.0-android.apk`) from release `v0.3.0` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.3.0 -R qybaihe/skyphone --pattern \"skyphone_0.3.0_x64-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "jd-opensource/AnyDive",
+          "owner": "jd-opensource",
+          "name": "AnyDive",
+          "rank": 26,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/jd-opensource/AnyDive",
+          "stars": 723,
+          "forks": 64,
+          "openIssues": 4,
+          "language": "JavaScript",
+          "license": "APACHE-2.0",
+          "created": "2026-12-17",
+          "pushed": "2026-12-22T12:19:52Z",
+          "release": "",
+          "summary": "Unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible multimodal desktop and device control.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and inspect/install dependencies using **Node.js `v24.20.0`** or **Python `3.12.10`** (`uv`).\n  ```powershell\n  gh repo clone jd-opensource/AnyDive\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and inspect/install dependencies using **Node.js `v24.20.0`** or **Python `3.12.10`** (`uv`)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone jd-opensource/AnyDive"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "DanielOu1208/stardive",
+          "owner": "DanielOu1208",
+          "name": "stardive",
+          "rank": 27,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/DanielOu1208/stardive",
+          "stars": 675,
+          "forks": 114,
+          "openIssues": 1,
+          "language": "Swift",
+          "license": "APACHE-2.0",
+          "created": "2026-12-16",
+          "pushed": "2026-12-18T23:19:34Z",
+          "release": "v0.1.0-beta.2",
+          "summary": "Voice-driven Swift agent that operates an iPhone directly on-device in real time.",
+          "apply": {
+            "raw": "- **Platform Limitation (iOS / Xcode Only):** Distributed as `Stardive.ipa` in release `v0.1.0-beta.2` for iOS; clone via **`gh 2.97.0`** on Windows only to inspect Swift source.\n  ```powershell\n  gh repo clone DanielOu1208/stardive\n  ```",
+            "notes": [
+              "**Platform Limitation (iOS / Xcode Only):** Distributed as `Stardive.ipa` in release `v0.1.0-beta.2` for iOS; clone via **`gh 2.97.0`** on Windows only to inspect Swift source."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone DanielOu1208/stardive"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "shellus/phonelink",
+          "owner": "shellus",
+          "name": "phonelink",
+          "rank": 28,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/shellus/phonelink",
+          "stars": 666,
+          "forks": 120,
+          "openIssues": 2,
+          "language": "Java",
+          "license": "MIT",
+          "created": "2026-12-18",
+          "pushed": "2026-12-21T13:53:11Z",
+          "release": "v1.0.0",
+          "summary": "Self-hosted Android-over-WebRTC bridge turning a spare SIM/eSIM Android phone into a browser/mobile second line with calls, SMS OTPs, and eSIM switching.",
+          "apply": {
+            "raw": "- **Ready on Baseline (Bridge) / Android APKs Provided:** Clone via **`gh 2.97.0`** and download `phonelink-host-v1.7.apk` / `phonelink-client-v2.5.apk` from release `v1.0.0` (containerized deploy requires **Docker**, **not installed**).\n  ```powershell\n  gh repo clone shellus/phonelink\n  gh release download v1.0.0 -R shellus/phonelink --pattern \"*.apk\"\n  ```",
+            "notes": [
+              "**Ready on Baseline (Bridge) / Android APKs Provided:** Clone via **`gh 2.97.0`** and download `phonelink-host-v1.7.apk` / `phonelink-client-v2.5.apk` from release `v1.0.0` (containerized deploy requires **Docker**, **not installed**)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone shellus/phonelink\n  gh release download v1.0.0 -R shellus/phonelink --pattern \"*.apk\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": [
+              "Docker (optional/workaround)"
+            ]
+          }
+        },
+        {
+          "id": "facebookincubator/origami-oss",
+          "owner": "facebookincubator",
+          "name": "origami-oss",
+          "rank": 29,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/facebookincubator/origami-oss",
+          "stars": 663,
+          "forks": 54,
+          "openIssues": 0,
+          "language": "Objective-C++",
+          "license": "APACHE-2.0",
+          "created": "2026-12-16",
+          "pushed": "2026-12-20T14:05:33Z",
+          "release": "",
+          "summary": "Open-source release of Meta's Origami Studio interactive UI prototyping canvas and patch evaluation engine.",
+          "apply": {
+            "raw": "- **Platform Limitation (macOS Only):** Targets macOS/Xcode (`build.sh`); clone via **`gh 2.97.0`** on Windows only if reviewing the graph/animation engine source.\n  ```powershell\n  gh repo clone facebookincubator/origami-oss\n  ```",
+            "notes": [
+              "**Platform Limitation (macOS Only):** Targets macOS/Xcode (`build.sh`); clone via **`gh 2.97.0`** on Windows only if reviewing the graph/animation engine source."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone facebookincubator/origami-oss"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "MiG-NJU/MiniSkydive",
+          "owner": "MiG-NJU",
+          "name": "MiniSkydive",
+          "rank": 30,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/MiG-NJU/MiniSkydive",
+          "stars": 648,
+          "forks": 68,
+          "openIssues": 6,
+          "language": "Python",
+          "license": "APACHE-2.0",
+          "created": "2026-12-16",
+          "pushed": "2026-12-22T15:17:17Z",
+          "release": "v0.2.0",
+          "summary": "Open-source full-duplex computer-use desktop and Android agent inspired by OpenAI Skydive.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** Download `MiniSkydive-Windows-x64-Setup.exe` (or `MiniSkydive-Windows-x64.zip`) from release `v0.2.0` via **`gh 2.97.0`**, or run source with **`uv 0.12.5`** on **Python `3.12.10`**.\n  ```powershell\n  gh release download v0.2.0 -R MiG-NJU/MiniSkydive --pattern \"MiniSkydive-Windows-x64-Setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** Download `MiniSkydive-Windows-x64-Setup.exe` (or `MiniSkydive-Windows-x64.zip`) from release `v0.2.0` via **`gh 2.97.0`**, or run source with **`uv 0.12.5`** on **Python `3.12.10`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.2.0 -R MiG-NJU/MiniSkydive --pattern \"MiniSkydive-Windows-x64-Setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "voyager-so/physika",
+          "owner": "voyager-so",
+          "name": "physika",
+          "rank": 31,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/voyager-so/physika",
+          "stars": 624,
+          "forks": 45,
+          "openIssues": 2,
+          "language": "C++",
+          "license": "Other",
+          "created": "2026-12-16",
+          "pushed": "2026-12-20T07:10:14Z",
+          "release": "v0.3.0",
+          "summary": "High-speed rigid-body, fracture, and destruction physics engine for AI agents and Blender (up to 15x faster than standard solvers).",
+          "apply": {
+            "raw": "- **Prebuilt Windows Wheel & Archive Available:** **C++ Build Tools** are **not installed**; download `physika-0.3.0-py3-none-win_amd64.whl` or `physika-0.3.0-windows-x64.zip` from release `v0.3.0` via **`gh 2.97.0`** and install into **Python `3.12.10`** via **`uv 0.12.5`**.\n  ```powershell\n  gh release download v0.3.0 -R voyager-so/physika --pattern \"*win*\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Wheel & Archive Available:** **C++ Build Tools** are **not installed**; download `physika-0.3.0-py3-none-win_amd64.whl` or `physika-0.3.0-windows-x64.zip` from release `v0.3.0` via **`gh 2.97.0`** and install into **Python `3.12.10`** via **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.3.0 -R voyager-so/physika --pattern \"*win*\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Valen-Team/open-skydive",
+          "owner": "Valen-Team",
+          "name": "open-skydive",
+          "rank": 32,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Valen-Team/open-skydive",
+          "stars": 606,
+          "forks": 145,
+          "openIssues": 17,
+          "language": "JavaScript",
+          "license": "APACHE-2.0",
+          "created": "2026-12-15",
+          "pushed": "2026-12-22T10:41:01Z",
+          "release": "v0.6.3",
+          "summary": "Cross-platform open-source voice and screen assistant replicating OpenAI Skydive on Windows, macOS, and Linux.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary / Ready on Baseline:** Download `Open-Skydive-0.6.3-windows-x64.exe` from release `v0.6.3` via **`gh 2.97.0`**, or run from source on **Node.js `v24.20.0`**.\n  ```powershell\n  gh release download v0.6.3 -R Valen-Team/open-skydive --pattern \"Open-Skydive-0.6.3-windows-x64.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary / Ready on Baseline:** Download `Open-Skydive-0.6.3-windows-x64.exe` from release `v0.6.3` via **`gh 2.97.0`**, or run from source on **Node.js `v24.20.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.6.3 -R Valen-Team/open-skydive --pattern \"Open-Skydive-0.6.3-windows-x64.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "icodehq/icode-dive",
+          "owner": "icodehq",
+          "name": "icode-dive",
+          "rank": 33,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/icodehq/icode-dive",
+          "stars": 602,
+          "forks": 27,
+          "openIssues": 3,
+          "language": "Go",
+          "license": "APACHE-2.0",
+          "created": "2026-12-15",
+          "pushed": "2026-12-22T13:58:13Z",
+          "release": "v0.5.8",
+          "summary": "Voice-first, local-first computer-use harness with an interactive Orb HUD tailored for driving coding agents.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Go** is **not installed**; download `iCode-Dive-0.5.8-win-x64-setup.exe` from release `v0.5.8` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.5.8 -R icodehq/icode-dive --pattern \"iCode-Dive-0.5.8-win-x64-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Go** is **not installed**; download `iCode-Dive-0.5.8-win-x64-setup.exe` from release `v0.5.8` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.5.8 -R icodehq/icode-dive --pattern \"iCode-Dive-0.5.8-win-x64-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "EschatiaLabs/localdive",
+          "owner": "EschatiaLabs",
+          "name": "localdive",
+          "rank": 34,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/EschatiaLabs/localdive",
+          "stars": 578,
+          "forks": 128,
+          "openIssues": 93,
+          "language": "Python",
+          "license": "APACHE-2.0",
+          "created": "2026-12-15",
+          "pushed": "2026-12-22T14:35:08Z",
+          "release": "v0.2.5",
+          "summary": "Fully local, free open-source voice-to-desktop agent alternative to OpenAI Skydive with prebuilt Python wheels.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Install `localdive-0.2.5-py3-none-any.whl` from release `v0.2.5` or clone via **`gh 2.97.0`** into a **Python `3.12.10`** venv using **`uv 0.12.5`**.\n  ```powershell\n  gh release download v0.2.5 -R EschatiaLabs/localdive --pattern \"*.whl\"\n  uv venv --python 3.12\n  uv pip install localdive-0.2.5-py3-none-any.whl\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Install `localdive-0.2.5-py3-none-any.whl` from release `v0.2.5` or clone via **`gh 2.97.0`** into a **Python `3.12.10`** venv using **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.2.5 -R EschatiaLabs/localdive --pattern \"*.whl\"\n  uv venv --python 3.12\n  uv pip install localdive-0.2.5-py3-none-any.whl"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "teee000/Roll-JEPA",
+          "owner": "teee000",
+          "name": "Roll-JEPA",
+          "rank": 35,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/teee000/Roll-JEPA",
+          "stars": 576,
+          "forks": 101,
+          "openIssues": 7,
+          "language": "Python",
+          "license": "Unspecified",
+          "created": "2026-12-15",
+          "pushed": "2026-12-19T02:38:38Z",
+          "release": "",
+          "summary": "Tianjin University research codebase achieving 96.7% success across 40 LIBERO robotics tasks using a 20M-parameter JEPA policy.",
+          "apply": {
+            "raw": "- **Ready on Baseline (GPU Recommended):** Clone via **`gh 2.97.0`** and set up an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**.\n  ```powershell\n  gh repo clone teee000/Roll-JEPA\n  Set-Location \"Roll-JEPA\"\n  uv venv --python 3.12\n  ```",
+            "notes": [
+              "**Ready on Baseline (GPU Recommended):** Clone via **`gh 2.97.0`** and set up an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone teee000/Roll-JEPA\n  Set-Location \"Roll-JEPA\"\n  uv venv --python 3.12"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "alesha-pro/weird-silicon",
+          "owner": "alesha-pro",
+          "name": "weird-silicon",
+          "rank": 36,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/alesha-pro/weird-silicon",
+          "stars": 564,
+          "forks": 78,
+          "openIssues": 10,
+          "language": "Python",
+          "license": "Other",
+          "created": "2026-12-16",
+          "pushed": "2026-12-21T16:44:55Z",
+          "release": "",
+          "summary": "Seven hardware- and parser-level AI experiments running neural nets inside H.264 decoders, page tables, fonts, PDFs, and GF(2) checksums.",
+          "apply": {
+            "raw": "- **Ready on Baseline (Mixed Python/Linux Experiments):** Clone via **`gh 2.97.0`** and run Python experiments in **Python `3.12.10`** via **`uv 0.12.5`** (Linux MMU/GPU-specific demos require Linux/WSL).\n  ```powershell\n  gh repo clone alesha-pro/weird-silicon\n  ```",
+            "notes": [
+              "**Ready on Baseline (Mixed Python/Linux Experiments):** Clone via **`gh 2.97.0`** and run Python experiments in **Python `3.12.10`** via **`uv 0.12.5`** (Linux MMU/GPU-specific demos require Linux/WSL)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone alesha-pro/weird-silicon"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "os6/nocamera",
+          "owner": "os6",
+          "name": "nocamera",
+          "rank": 37,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/os6/nocamera",
+          "stars": 547,
+          "forks": 32,
+          "openIssues": 13,
+          "language": "Swift",
+          "license": "MIT",
+          "created": "2026-12-15",
+          "pushed": "2026-12-15T13:43:25Z",
+          "release": "v1.0",
+          "summary": "macOS utility that uses the MacBook screen as a lamp and reads object colors via the ambient light sensor with the camera disabled.",
+          "apply": {
+            "raw": "- **Platform Limitation (macOS Only):** Requires macOS ambient light sensor APIs (`nocamera.swift`); clone via **`gh 2.97.0`** only for Swift reference.\n  ```powershell\n  gh repo clone os6/nocamera\n  ```",
+            "notes": [
+              "**Platform Limitation (macOS Only):** Requires macOS ambient light sensor APIs (`nocamera.swift`); clone via **`gh 2.97.0`** only for Swift reference."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone os6/nocamera"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Prithvi-Web/cinematic-city-blender",
+          "owner": "Prithvi-Web",
+          "name": "cinematic-city-blender",
+          "rank": 38,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Prithvi-Web/cinematic-city-blender",
+          "stars": 520,
+          "forks": 44,
+          "openIssues": 0,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2026-12-16",
+          "pushed": "2026-12-16T21:19:39Z",
+          "release": "v1.0",
+          "summary": "Procedural 8K 10-second Manhattan flyover built entirely via Python code in Blender with 7.5M triangles and zero downloaded assets.",
+          "apply": {
+            "raw": "- **Ready on Baseline (Blender Required for Render):** Clone via **`gh 2.97.0`** or download `Cinematic_City_Blender.zip` from release `v1.0` and run inside Blender (`winget install BlenderFoundation.Blender`).\n  ```powershell\n  gh release download v1.0 -R Prithvi-Web/cinematic-city-blender --pattern \"Cinematic_City_Blender.zip\"\n  ```",
+            "notes": [
+              "**Ready on Baseline (Blender Required for Render):** Clone via **`gh 2.97.0`** or download `Cinematic_City_Blender.zip` from release `v1.0` and run inside Blender (`winget install BlenderFoundation.Blender`)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v1.0 -R Prithvi-Web/cinematic-city-blender --pattern \"Cinematic_City_Blender.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "challmy/Sharkode",
+          "owner": "challmy",
+          "name": "Sharkode",
+          "rank": 39,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/challmy/Sharkode",
+          "stars": 504,
+          "forks": 93,
+          "openIssues": 1,
+          "language": "Swift",
+          "license": "Other",
+          "created": "2026-12-17",
+          "pushed": "2026-12-22T13:44:38Z",
+          "release": "",
+          "summary": "Mobile companion that lets you monitor, voice-reply, and remotely steer desktop Codex and Cursor sessions from iOS or Android.",
+          "apply": {
+            "raw": "- **Platform / Multi-Device (Mac Host + Mobile):** Targets macOS host (`Mac/`) plus mobile peers (`Android/`, `LiveActivity/`); clone via **`gh 2.97.0`** to inspect source.\n  ```powershell\n  gh repo clone challmy/Sharkode\n  ```",
+            "notes": [
+              "**Platform / Multi-Device (Mac Host + Mobile):** Targets macOS host (`Mac/`) plus mobile peers (`Android/`, `LiveActivity/`); clone via **`gh 2.97.0`** to inspect source."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone challmy/Sharkode"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "stuible/disbar",
+          "owner": "stuible",
+          "name": "disbar",
+          "rank": 40,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/stuible/disbar",
+          "stars": 494,
+          "forks": 15,
+          "openIssues": 9,
+          "language": "Swift",
+          "license": "Unspecified",
+          "created": "2026-12-15",
+          "pushed": "2026-12-22T04:16:13Z",
+          "release": "v1.6.0",
+          "summary": "macOS menu bar utility hiding the macOS 27.3+ System & App Protection Override Live Activity and fallback icon.",
+          "apply": {
+            "raw": "- **Platform Limitation (macOS Only):** Targets macOS (`Disbar-1.6.0.dmg`); clone via **`gh 2.97.0`** only if inspecting Swift source.\n  ```powershell\n  gh repo clone stuible/disbar\n  ```",
+            "notes": [
+              "**Platform Limitation (macOS Only):** Targets macOS (`Disbar-1.6.0.dmg`); clone via **`gh 2.97.0`** only if inspecting Swift source."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone stuible/disbar"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "extra-tool",
+            "statusLabel": "Needs Extra Tool",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "apple-aiml-research/ml-flito",
+          "owner": "apple-aiml-research",
+          "name": "ml-flito",
+          "rank": 41,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/apple-aiml-research/ml-flito",
+          "stars": 490,
+          "forks": 22,
+          "openIssues": 0,
+          "language": "Python",
+          "license": "Other",
+          "created": "2026-12-15",
+          "pushed": "2026-12-21T18:18:21Z",
+          "release": "",
+          "summary": "Apple AI/ML Research's FLiTo framework for fast, high-fidelity image-to-3D generation via image supervision.",
+          "apply": {
+            "raw": "- **Ready on Baseline (GPU/MPS Recommended):** Clone via **`gh 2.97.0`** and install Python dependencies in **Python `3.12.10`** using **`uv 0.12.5`**.\n  ```powershell\n  gh repo clone apple-aiml-research/ml-flito\n  Set-Location \"ml-flito\"\n  uv venv --python 3.12\n  ```",
+            "notes": [
+              "**Ready on Baseline (GPU/MPS Recommended):** Clone via **`gh 2.97.0`** and install Python dependencies in **Python `3.12.10`** using **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone apple-aiml-research/ml-flito\n  Set-Location \"ml-flito\"\n  uv venv --python 3.12"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "Piwqust/BoltTorrent",
+          "owner": "Piwqust",
+          "name": "BoltTorrent",
+          "rank": 42,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/Piwqust/BoltTorrent",
+          "stars": 465,
+          "forks": 29,
+          "openIssues": 10,
+          "language": "Rust",
+          "license": "GPL-3.0",
+          "created": "2026-12-16",
+          "pushed": "2026-12-22T15:07:08Z",
+          "release": "v2.6.0",
+          "summary": "Native GPU-accelerated Rust BitTorrent client for Windows and macOS featuring a qBittorrent-compatible Web API and VPN kill switch.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `bolttorrent-setup.exe` or `bolttorrent-2.6.0-windows-x64.zip` from release `v2.6.0` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v2.6.0 -R Piwqust/BoltTorrent --pattern \"bolttorrent-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer Available:** **Rust (`cargo`)** is **not installed**; download `bolttorrent-setup.exe` or `bolttorrent-2.6.0-windows-x64.zip` from release `v2.6.0` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v2.6.0 -R Piwqust/BoltTorrent --pattern \"bolttorrent-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "AlibabaResearch/SparkDiffusion",
+          "owner": "AlibabaResearch",
+          "name": "SparkDiffusion",
+          "rank": 43,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/AlibabaResearch/SparkDiffusion",
+          "stars": 447,
+          "forks": 59,
+          "openIssues": 0,
+          "language": "Python",
+          "license": "APACHE-2.0",
+          "created": "2026-12-17",
+          "pushed": "2026-12-22T07:58:01Z",
+          "release": "",
+          "summary": "Alibaba video-generation acceleration framework (`RoLA × CrossDistill × FP8`) delivering up to 265x faster DiT inference and streaming audio-visual synthesis.",
+          "apply": {
+            "raw": "- **Ready on Baseline (NVIDIA GPU Required for FP8):** Clone via **`gh 2.97.0`** and create an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**.\n  ```powershell\n  gh repo clone AlibabaResearch/SparkDiffusion\n  Set-Location \"SparkDiffusion\"\n  uv venv --python 3.12\n  ```",
+            "notes": [
+              "**Ready on Baseline (NVIDIA GPU Required for FP8):** Clone via **`gh 2.97.0`** and create an isolated **Python `3.12.10`** environment with **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone AlibabaResearch/SparkDiffusion\n  Set-Location \"SparkDiffusion\"\n  uv venv --python 3.12"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "AryaBandhu/jiwa",
+          "owner": "AryaBandhu",
+          "name": "jiwa",
+          "rank": 44,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/AryaBandhu/jiwa",
+          "stars": 428,
+          "forks": 60,
+          "openIssues": 22,
+          "language": "JavaScript",
+          "license": "MIT",
+          "created": "2026-12-17",
+          "pushed": "2026-12-20T19:45:56Z",
+          "release": "v0.9.3",
+          "summary": "Cross-platform open-source voice assistant for Windows and macOS supporting Hindi, English, and Hinglish commands to launch apps and click UI elements.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer / Ready on Baseline:** Download `Jiwa-0.9.3-win-x64-Setup.exe` from release `v0.9.3` via **`gh 2.97.0`**, or run from source on **Node.js `v24.20.0`**.\n  ```powershell\n  gh release download v0.9.3 -R AryaBandhu/jiwa --pattern \"Jiwa-0.9.3-win-x64-Setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer / Ready on Baseline:** Download `Jiwa-0.9.3-win-x64-Setup.exe` from release `v0.9.3` via **`gh 2.97.0`**, or run from source on **Node.js `v24.20.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.9.3 -R AryaBandhu/jiwa --pattern \"Jiwa-0.9.3-win-x64-Setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "gmidave/ai-motion-studio",
+          "owner": "gmidave",
+          "name": "ai-motion-studio",
+          "rank": 45,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/gmidave/ai-motion-studio",
+          "stars": 427,
+          "forks": 57,
+          "openIssues": 0,
+          "language": "Shell",
+          "license": "Other",
+          "created": "2026-12-17",
+          "pushed": "2026-12-17T21:52:35Z",
+          "release": "",
+          "summary": "All-in-one AI motion graphics, 3D, VFX, CAD, editing, and audio studio skill pack bundling 38 open-source pipelines and MCP bridges for coding agents.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and inspect `setup/`, `skills/`, and `mcp/` (**FFmpeg `9.0.2`**, **Node.js `v24.20.0`**, and **Python `3.12.10`** are installed).\n  ```powershell\n  gh repo clone gmidave/ai-motion-studio\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and inspect `setup/`, `skills/`, and `mcp/` (**FFmpeg `9.0.2`**, **Node.js `v24.20.0`**, and **Python `3.12.10`** are installed)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone gmidave/ai-motion-studio"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "Python 3.12",
+              "gh CLI",
+              "FFmpeg"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "wesbos/freshbos",
+          "owner": "wesbos",
+          "name": "freshbos",
+          "rank": 46,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/wesbos/freshbos",
+          "stars": 424,
+          "forks": 66,
+          "openIssues": 14,
+          "language": "TypeScript",
+          "license": "MIT",
+          "created": "2026-12-16",
+          "pushed": "2026-12-22T15:20:43Z",
+          "release": "v0.8.22",
+          "summary": "Open-source self-hosted invoicing and accounting app built by Wes Bos to run on Cloudflare Workers, SQLite Durable Objects, and R2.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and run/deploy with **Node.js `v24.20.0`** (`npm` / Wrangler).\n  ```powershell\n  gh repo clone wesbos/freshbos\n  Set-Location \"freshbos\"\n  npm install\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and run/deploy with **Node.js `v24.20.0`** (`npm` / Wrangler)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone wesbos/freshbos\n  Set-Location \"freshbos\"\n  npm install"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "CharlieDreemur/Anyone3D",
+          "owner": "CharlieDreemur",
+          "name": "Anyone3D",
+          "rank": 47,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/CharlieDreemur/Anyone3D",
+          "stars": 399,
+          "forks": 40,
+          "openIssues": 0,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2026-12-15",
+          "pushed": "2026-12-22T04:35:12Z",
+          "release": "sam-showcase-v2",
+          "summary": "Blender + coding agent skill pipeline converting a single portrait into an editable 3D head mesh with facial rig and continuous shape keys.",
+          "apply": {
+            "raw": "- **Ready on Baseline (Blender Required for Rigging):** Clone via **`gh 2.97.0`**, install Node helpers on **Node.js `v24.20.0`**, and open sample `.blend` rigs in Blender (`winget install BlenderFoundation.Blender`).\n  ```powershell\n  gh repo clone CharlieDreemur/Anyone3D\n  ```",
+            "notes": [
+              "**Ready on Baseline (Blender Required for Rigging):** Clone via **`gh 2.97.0`**, install Node helpers on **Node.js `v24.20.0`**, and open sample `.blend` rigs in Blender (`winget install BlenderFoundation.Blender`)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone CharlieDreemur/Anyone3D"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Node.js / npm",
+              "Python 3.12",
+              "gh CLI",
+              "winget"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "NoizAI/AuraWorld",
+          "owner": "NoizAI",
+          "name": "AuraWorld",
+          "rank": 48,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/NoizAI/AuraWorld",
+          "stars": 353,
+          "forks": 56,
+          "openIssues": 0,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2026-12-16",
+          "pushed": "2026-12-17T04:24:46Z",
+          "release": "",
+          "summary": "HKUST & Noiz AI research agent harness for self-evolving code-to-world 3D environment generation.",
+          "apply": {
+            "raw": "- **Ready on Baseline:** Clone via **`gh 2.97.0`** and install `requirements.txt` in an isolated **Python `3.12.10`** environment using **`uv 0.12.5`**.\n  ```powershell\n  gh repo clone NoizAI/AuraWorld\n  Set-Location \"AuraWorld\"\n  uv venv --python 3.12\n  uv pip install -r requirements.txt\n  ```",
+            "notes": [
+              "**Ready on Baseline:** Clone via **`gh 2.97.0`** and install `requirements.txt` in an isolated **Python `3.12.10`** environment using **`uv 0.12.5`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh repo clone NoizAI/AuraWorld\n  Set-Location \"AuraWorld\"\n  uv venv --python 3.12\n  uv pip install -r requirements.txt"
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "ready",
+            "statusLabel": "Ready on Baseline",
+            "usesTools": [
+              "Python 3.12",
+              "uv",
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "colonelpanic8/freefall",
+          "owner": "colonelpanic8",
+          "name": "freefall",
+          "rank": 49,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/colonelpanic8/freefall",
+          "stars": 343,
+          "forks": 73,
+          "openIssues": 14,
+          "language": "Rust",
+          "license": "MIT",
+          "created": "2026-12-15",
+          "pushed": "2026-12-22T05:50:45Z",
+          "release": "v0.15.0",
+          "summary": "Native Rust client for OpenAI Skydive supporting Windows, Linux (Wayland/X11), and Android with voice/text control and click overlays.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Installer / Binary Available:** **Rust (`cargo`)** is **not installed**; download `Freefall-0.15.0-x86_64-setup.exe` or `freefall-v0.15.0-windows-x86_64.zip` from release `v0.15.0` via **`gh 2.97.0`**.\n  ```powershell\n  gh release download v0.15.0 -R colonelpanic8/freefall --pattern \"Freefall-0.15.0-x86_64-setup.exe\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Installer / Binary Available:** **Rust (`cargo`)** is **not installed**; download `Freefall-0.15.0-x86_64-setup.exe` or `freefall-v0.15.0-windows-x86_64.zip` from release `v0.15.0` via **`gh 2.97.0`**."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v0.15.0 -R colonelpanic8/freefall --pattern \"Freefall-0.15.0-x86_64-setup.exe\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        },
+        {
+          "id": "V3sr/chonk.cpp",
+          "owner": "V3sr",
+          "name": "chonk.cpp",
+          "rank": 50,
+          "category": "rising",
+          "reportDate": "2026-12-22",
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "stars": 325,
+          "forks": 28,
+          "openIssues": 5,
+          "language": "Python",
+          "license": "MIT",
+          "created": "2026-12-18",
+          "pushed": "2026-12-22T08:02:27Z",
+          "release": "v2.0.2",
+          "summary": "CUDA/Vulkan extensions for `llama.cpp` caching MoE experts in VRAM and overlapping PCIe transfers so 95B models run on 12–32 GB GPUs.",
+          "apply": {
+            "raw": "- **Prebuilt Windows Binary Available:** **C++/CUDA compilers** are **not installed**; download `chonk-v2.0.2-windows-x64-cuda.zip` or `chonk-v2.0.2-windows-x64-vulkan.zip` from release `v2.0.2` via **`gh 2.97.0`** (**Vulkan Runtime** is present).\n  ```powershell\n  gh release download v2.0.2 -R V3sr/chonk.cpp --pattern \"chonk-v2.0.2-windows-x64*.zip\"\n  ```",
+            "notes": [
+              "**Prebuilt Windows Binary Available:** **C++/CUDA compilers** are **not installed**; download `chonk-v2.0.2-windows-x64-cuda.zip` or `chonk-v2.0.2-windows-x64-vulkan.zip` from release `v2.0.2` via **`gh 2.97.0`** (**Vulkan Runtime** is present)."
+            ],
+            "commands": [
+              {
+                "lang": "powershell",
+                "code": "gh release download v2.0.2 -R V3sr/chonk.cpp --pattern \"chonk-v2.0.2-windows-x64*.zip\""
+              }
+            ]
+          },
+          "compatibility": {
+            "status": "prebuilt",
+            "statusLabel": "Prebuilt / Installer",
+            "usesTools": [
+              "gh CLI"
+            ],
+            "missingDeps": []
+          }
+        }
+      ],
+      "totalProjects": 100
+    },
     {
       "date": "2026-12-21",
       "filename": "2026-12-21.md",
